@@ -1,5 +1,5 @@
 /* Gastos ZUMA — service worker. Cambia VERSION al publicar una versión nueva. */
-const VERSION = 'gastos-zuma-2.0.1';
+const VERSION = 'gastos-zuma-2.1.0';
 const ASSETS = [
   './',
   './index.html',
