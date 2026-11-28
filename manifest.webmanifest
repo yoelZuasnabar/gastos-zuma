@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "Gastos ZUMA",
+  "short_name": "Gastos ZUMA",
+  "description": "Control de gastos personales: registro rápido, presupuesto mensual, deudas y cuotas, y fotos de comprobantes.",
+  "lang": "es-PE",
+  "dir": "ltr",
+  "start_url": "./?src=app",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0E2240",
+  "theme_color": "#0E2240",
+  "categories": ["finance", "productivity"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Nuevo gasto", "short_name": "Gasto", "url": "./?nuevo=gasto", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Nuevo ingreso", "short_name": "Ingreso", "url": "./?nuevo=ingreso", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
+    { "name": "Deudas y cuotas", "short_name": "Deudas", "url": "./?tab=deudas", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] }
+  ]
+}
