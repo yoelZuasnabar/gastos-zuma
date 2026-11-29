@@ -1,5 +1,5 @@
 /* Gastos ZUMA — service worker. Cambia VERSION al publicar una versión nueva. */
-const VERSION = 'gastos-zuma-2.6.1';
+const VERSION = 'gastos-zuma-2.7.0';
 const ASSETS = [
   './',
   './index.html',
@@ -10,6 +10,7 @@ const ASSETS = [
   './icon-maskable-512.png',
   './apple-touch-icon.png',
   './lib/jspdf.umd.min.js',
+  './lib/pdf-lib.min.js',
   './lib/jspdf.plugin.autotable.min.js',
   './lib/xlsx.mini.min.js',
   './lib/firebase.js'
