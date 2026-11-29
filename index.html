@@ -537,6 +537,65 @@ nav.bot .fab .ico{width:28px;height:28px;stroke-width:2.6}
 .cptbox .grid2{margin-top:12px}
 .cptbox .fld{margin-bottom:0}
 
+/* Préstamos */
+.dadd{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dadd .btn-add{margin-bottom:12px}
+.btn-add.pres{border-style:solid;border-color:color-mix(in srgb,var(--gold) 70%,var(--line));background:color-mix(in srgb,var(--gold) 12%,var(--card));color:var(--ink)}
+.btn-add.pres .ico{color:var(--gold2)}
+[data-theme=dark] .btn-add.pres .ico{color:var(--gold)}
+.pcard{cursor:pointer;border-left:4px solid color-mix(in srgb,var(--gold) 70%,var(--line))}
+.pdir button{display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.pdir button .ico{width:16px;height:16px}
+.plib{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.plb{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);text-align:left;color:var(--ink);min-width:0;font:inherit}
+.plb .pf-av.xs{width:36px;height:36px;font-size:13px;flex:none}
+.plb.emp .pf-av.xs{border-radius:10px;border:1px solid var(--line);background:#fff}
+.plb.emp .pf-av img{object-fit:contain;padding:3px}
+.plb span{min-width:0}
+.plb b{display:block;font-size:13.5px;line-height:1.2;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.plb small{display:block;font-size:12px;color:var(--muted)}
+.plb.on{border-color:var(--navy);background:color-mix(in srgb,var(--navy2) 8%,var(--card));box-shadow:inset 0 0 0 1px var(--navy)}
+[data-theme=dark] .plb.on{border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
+.pmonto{display:grid;grid-template-columns:1fr 118px;gap:8px}
+.pmonto #pm{font-size:20px;font-weight:700}
+.medios.wrap{flex-wrap:wrap;overflow:visible}
+.archbox{margin-top:12px}
+.arch-ay{margin:-4px 0 0;font-size:12.5px;color:var(--muted)}
+.p-hero{background:linear-gradient(150deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;border-radius:18px;padding:16px;margin:6px 0 14px;position:relative;overflow:hidden}
+.p-hero::after{content:'';position:absolute;right:-30px;top:-30px;width:120px;height:120px;border-radius:50%;background:color-mix(in srgb,var(--c) 45%,transparent);opacity:.5}
+.p-top{display:flex;align-items:center;justify-content:space-between;gap:8px;position:relative;z-index:1}
+.p-dir{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;background:rgba(255,255,255,.12);border-radius:999px;padding:5px 10px}
+.p-dir .ico{width:15px;height:15px;color:var(--gold)}
+.p-hero .badge{position:relative;z-index:1}
+.p-hero .badge:not(.ok):not(.bad):not(.warn){background:rgba(255,255,255,.14);color:#fff}
+.p-amt{display:block;font-size:31px;font-weight:800;margin:10px 0 2px;position:relative;z-index:1}
+.p-who{display:block;font-size:14.5px;opacity:.9;margin-bottom:12px;position:relative;z-index:1}
+.p-hero .pbar{background:rgba(255,255,255,.18);position:relative;z-index:1}
+.p-hero .pbar i.ok{background:var(--gold)}
+.p-nums{display:flex;justify-content:space-between;gap:10px;font-size:13px;margin-top:7px;opacity:.92;position:relative;z-index:1}
+.p-sec{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.p-sec small{font-size:12.5px;color:var(--muted);font-weight:600}
+.p-vacio{font-size:13.5px;margin:0 2px 10px}
+.p-list{margin-bottom:10px;box-shadow:none}
+.p-fin{display:flex;align-items:center;justify-content:center;gap:8px;padding:14px;border-radius:14px;background:color-mix(in srgb,var(--ok) 12%,var(--card));color:var(--ok);font-weight:700;margin-top:10px}
+.p-mini{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;background:var(--soft);margin:4px 0 14px;font-size:14px}
+.p-mini>.ico{width:22px;height:22px;color:var(--c);flex:none}
+.p-mini small{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
+.det-nofoto.falta{border-color:color-mix(in srgb,var(--warn) 55%,var(--line));background:color-mix(in srgb,var(--gold) 7%,transparent)}
+.det-nofoto.falta>.ico{color:var(--warn);opacity:1}
+.det-nofoto.falta span{font-size:13px}
+.prestag{background:color-mix(in srgb,var(--gold) 12%,var(--card));border-color:color-mix(in srgb,var(--gold) 55%,var(--line))}
+.prestag .ico{color:var(--gold2)}
+.presel{margin:10px 0 0}
+.presel span{display:inline-flex;align-items:center;gap:6px}
+.presel .ico{width:16px;height:16px;color:var(--gold2)}
+.chip.warnc{border-color:color-mix(in srgb,var(--warn) 55%,var(--line));color:var(--warn)}
+.hlink.warnl{background:color-mix(in srgb,var(--gold) 10%,var(--card));color:var(--ink);border:1px dashed color-mix(in srgb,var(--warn) 55%,var(--line));gap:8px;justify-content:flex-start}
+.hlink.warnl>span{flex:1}
+.hlink.warnl .ico{color:var(--warn)}
+#pwrap .det-foto{min-height:150px}
+#pwrap .det-foto img{max-height:240px}
+
 </style>
 </head>
 <body>
@@ -549,8 +608,8 @@ nav.bot .fab .ico{width:28px;height:28px;stroke-width:2.6}
 <input type="file" id="in-restore" accept="application/json,.json" class="hidden">
 <script>
 'use strict';
-const APP_VERSION='2.3.0';
-const ICONS={"utensils":"<path d=\"M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2\"/><path d=\"M7 2v20\"/><path d=\"M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7\"/>","bus":"<path d=\"M8 6v6\"/><path d=\"M15 6v6\"/><path d=\"M2 12h19.6\"/><path d=\"M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3\"/><circle cx=\"7\" cy=\"18\" r=\"2\"/><path d=\"M9 18h5\"/><circle cx=\"16\" cy=\"18\" r=\"2\"/>","plane":"<path d=\"M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z\"/>","house":"<path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\"/><path d=\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/>","zap":"<path d=\"M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z\"/>","smartphone":"<rect x=\"6\" y=\"2\" width=\"12\" height=\"20\" rx=\"2\" ry=\"2\"/><path d=\"M12 18h.01\"/>","heart-pulse":"<path d=\"M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5\"/><path d=\"M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27\"/>","users":"<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><path d=\"M16 3.128a4 4 0 0 1 0 7.744\"/><path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/>","graduation-cap":"<path d=\"M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z\"/><path d=\"M22 10v6\"/><path d=\"M6 12.5V16a6 3 0 0 0 12 0v-3.5\"/>","shirt":"<path d=\"M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z\"/>","ticket":"<path d=\"M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z\"/><path d=\"M13 5v2\"/><path d=\"M13 17v2\"/><path d=\"M13 11v2\"/>","credit-card":"<rect width=\"20\" height=\"14\" x=\"2\" y=\"5\" rx=\"2\"/><line x1=\"2\" x2=\"22\" y1=\"10\" y2=\"10\"/><path d=\"M6 14h2\"/>","fuel":"<path d=\"M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 4 0v-6.998a2 2 0 0 0-.59-1.42L18 5\"/><path d=\"M14 21V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v16\"/><path d=\"M2 21h13\"/><path d=\"M3 9h11\"/>","gift":"<path d=\"M12 7v14\"/><path d=\"M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8\"/><path d=\"M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5\"/><rect x=\"3\" y=\"7\" width=\"18\" height=\"4\" rx=\"1\"/>","package":"<path d=\"M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z\"/><path d=\"M12 22V12\"/><polyline points=\"3.29 7 12 12 20.71 7\"/><path d=\"m7.5 4.27 9 5.15\"/>","briefcase":"<path d=\"M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16\"/><rect width=\"20\" height=\"14\" x=\"2\" y=\"6\" rx=\"2\"/>","hand-coins":"<path d=\"M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 17\"/><path d=\"m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9\"/><path d=\"m2 16 6 6\"/><circle cx=\"16\" cy=\"9\" r=\"2.9\"/><circle cx=\"6\" cy=\"5\" r=\"3\"/>","store":"<path d=\"M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5\"/><path d=\"M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244\"/><path d=\"M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05\"/>","trending-up":"<path d=\"M16 7h6v6\"/><path d=\"m22 7-8.5 8.5-5-5L2 17\"/>","car":"<path d=\"M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2\"/><circle cx=\"7\" cy=\"17\" r=\"2\"/><path d=\"M9 17h6\"/><circle cx=\"17\" cy=\"17\" r=\"2\"/>","baby":"<path d=\"M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5\"/><path d=\"M15 12h.01\"/><path d=\"M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1\"/><path d=\"M9 12h.01\"/>","dog":"<path d=\"M11.25 16.25h1.5L12 17z\"/><path d=\"M16 14v.5\"/><path d=\"M4.42 11.247A13.152 13.152 0 0 0 4 14.556C4 18.728 7.582 21 12 21s8-2.272 8-6.444a11.702 11.702 0 0 0-.493-3.309\"/><path d=\"M8 14v.5\"/><path d=\"M8.5 8.5c-.384 1.05-1.083 2.028-2.344 2.5-1.931.722-3.576-.297-3.656-1-.113-.994 1.177-6.53 4-7 1.923-.321 3.651.845 3.651 2.235A7.497 7.497 0 0 1 14 5.277c0-1.39 1.844-2.598 3.767-2.277 2.823.47 4.113 6.006 4 7-.08.703-1.725 1.722-3.656 1-1.261-.472-1.855-1.45-2.239-2.5\"/>","dumbbell":"<path d=\"M17.596 12.768a2 2 0 1 0 2.829-2.829l-1.768-1.767a2 2 0 0 0 2.828-2.829l-2.828-2.828a2 2 0 0 0-2.829 2.828l-1.767-1.768a2 2 0 1 0-2.829 2.829z\"/><path d=\"m2.5 21.5 1.4-1.4\"/><path d=\"m20.1 3.9 1.4-1.4\"/><path d=\"M5.343 21.485a2 2 0 1 0 2.829-2.828l1.767 1.768a2 2 0 1 0 2.829-2.829l-6.364-6.364a2 2 0 1 0-2.829 2.829l1.768 1.767a2 2 0 0 0-2.828 2.829z\"/><path d=\"m9.6 14.4 4.8-4.8\"/>","coffee":"<path d=\"M10 2v2\"/><path d=\"M14 2v2\"/><path d=\"M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1\"/><path d=\"M6 2v2\"/>","wallet":"<path d=\"M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1\"/><path d=\"M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4\"/>","landmark":"<path d=\"M10 18v-7\"/><path d=\"M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z\"/><path d=\"M14 18v-7\"/><path d=\"M18 18v-7\"/><path d=\"M3 22h18\"/><path d=\"M6 18v-7\"/>","banknote":"<rect width=\"20\" height=\"12\" x=\"2\" y=\"6\" rx=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><path d=\"M6 12h.01M18 12h.01\"/>","piggy-bank":"<path d=\"M11 17h3v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-3a3.16 3.16 0 0 0 2-2h1a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1h-1a5 5 0 0 0-2-4V3a4 4 0 0 0-3.2 1.6l-.3.4H11a6 6 0 0 0-6 6v1a5 5 0 0 0 2 4v3a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1z\"/><path d=\"M16 10h.01\"/><path d=\"M2 8v1a2 2 0 0 0 2 2h1\"/>","receipt":"<path d=\"M12 17V7\"/><path d=\"M16 8h-6a2 2 0 0 0 0 4h4a2 2 0 0 1 0 4H8\"/><path d=\"M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z\"/>","camera":"<path d=\"M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z\"/><circle cx=\"12\" cy=\"13\" r=\"3\"/>","image":"<rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" ry=\"2\"/><circle cx=\"9\" cy=\"9\" r=\"2\"/><path d=\"m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21\"/>","paperclip":"<path d=\"m16 6-8.414 8.586a2 2 0 0 0 2.829 2.829l8.414-8.586a4 4 0 1 0-5.657-5.657l-8.379 8.551a6 6 0 1 0 8.485 8.485l8.379-8.551\"/>","calendar-plus":"<path d=\"M16 18h6\"/><path d=\"M16 2v3\"/><path d=\"M19 15v6\"/><path d=\"M21 11.5V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h8.3\"/><path d=\"M3 9h18\"/><path d=\"M8 2v3\"/>","plus":"<path d=\"M5 12h14\"/><path d=\"M12 5v14\"/>","search":"<path d=\"m21 21-4.34-4.34\"/><circle cx=\"11\" cy=\"11\" r=\"8\"/>","x":"<path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/>","trash-2":"<path d=\"M10 11v6\"/><path d=\"M14 11v6\"/><path d=\"M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6\"/><path d=\"M3 6h18\"/><path d=\"M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2\"/>","copy":"<rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\"/><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"/>","pencil":"<path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\"/><path d=\"m15 5 4 4\"/>","chevron-left":"<path d=\"m15 18-6-6 6-6\"/>","chevron-right":"<path d=\"m9 18 6-6-6-6\"/>","list":"<path d=\"M3 5h.01\"/><path d=\"M3 12h.01\"/><path d=\"M3 19h.01\"/><path d=\"M8 5h13\"/><path d=\"M8 12h13\"/><path d=\"M8 19h13\"/>","target":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"12\" r=\"6\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/>","settings-2":"<path d=\"M14 17H5\"/><path d=\"M19 7h-9\"/><circle cx=\"17\" cy=\"17\" r=\"3\"/><circle cx=\"7\" cy=\"7\" r=\"3\"/>","download":"<path d=\"M12 15V3\"/><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><path d=\"m7 10 5 5 5-5\"/>","upload":"<path d=\"M12 3v12\"/><path d=\"m17 8-5-5-5 5\"/><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/>","file-spreadsheet":"<path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\"/><path d=\"M14 2v5a1 1 0 0 0 1 1h5\"/><path d=\"M8 13h2\"/><path d=\"M14 13h2\"/><path d=\"M8 17h2\"/><path d=\"M14 17h2\"/>","file-text":"<path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\"/><path d=\"M14 2v5a1 1 0 0 0 1 1h5\"/><path d=\"M10 9H8\"/><path d=\"M16 13H8\"/><path d=\"M16 17H8\"/>","share-2":"<circle cx=\"18\" cy=\"5\" r=\"3\"/><circle cx=\"6\" cy=\"12\" r=\"3\"/><circle cx=\"18\" cy=\"19\" r=\"3\"/><line x1=\"8.59\" x2=\"15.42\" y1=\"13.51\" y2=\"17.49\"/><line x1=\"15.41\" x2=\"8.59\" y1=\"6.51\" y2=\"10.49\"/>","sun":"<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2\"/><path d=\"M12 20v2\"/><path d=\"m4.93 4.93 1.41 1.41\"/><path d=\"m17.66 17.66 1.41 1.41\"/><path d=\"M2 12h2\"/><path d=\"M20 12h2\"/><path d=\"m6.34 17.66-1.41 1.41\"/><path d=\"m19.07 4.93-1.41 1.41\"/>","moon":"<path d=\"M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401\"/>","triangle-alert":"<path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/>","bell":"<path d=\"M10.268 21a2 2 0 0 0 3.464 0\"/><path d=\"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326\"/>","check":"<path d=\"M20 6 9 17l-5-5\"/>","rotate-ccw":"<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/>","info":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 16v-4\"/><path d=\"M12 8h.01\"/>","tag":"<path d=\"M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z\"/><circle cx=\"7.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\"/>","hammer":"<path d=\"m15 12-9.373 9.373a1 1 0 0 1-3.001-3L12 9\"/><path d=\"m18 15 4-4\"/><path d=\"m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172v-.344a2 2 0 0 0-.586-1.414l-1.657-1.657A6 6 0 0 0 12.516 3H9l1.243 1.243A6 6 0 0 1 12 8.485V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5\"/>","wrench":"<path d=\"M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z\"/>","beer":"<path d=\"M17 11h1a3 3 0 0 1 0 6h-1\"/><path d=\"M9 12v6\"/><path d=\"M13 12v6\"/><path d=\"M14 7.5c-1 0-1.44.5-3 .5s-2-.5-3-.5-1.72.5-2.5.5a2.5 2.5 0 0 1 0-5c.78 0 1.57.5 2.5.5S9.44 2 11 2s2 1.5 3 1.5 1.72-.5 2.5-.5a2.5 2.5 0 0 1 0 5c-.78 0-1.5-.5-2.5-.5Z\"/><path d=\"M5 8v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8\"/>","pill":"<path d=\"m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z\"/><path d=\"m8.5 8.5 7 7\"/>","tv":"<path d=\"m17 2-5 5-5-5\"/><rect width=\"20\" height=\"15\" x=\"2\" y=\"7\" rx=\"2\"/>","book-open":"<path d=\"M12 5v16\"/><path d=\"M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z\"/>","chart-pie":"<path d=\"M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z\"/><path d=\"M21.21 15.89A10 10 0 1 1 8 2.83\"/>","arrow-down-left":"<path d=\"M17 7 7 17\"/><path d=\"M17 17H7V7\"/>","arrow-up-right":"<path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/>","calendar-clock":"<path d=\"M16 2v3\"/><path d=\"M17 15.5v1.7l1 .625\"/><path d=\"M21 8.936V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h3.935\"/><path d=\"M3 9h9.873\"/><path d=\"M8 2v3\"/><circle cx=\"17\" cy=\"17\" r=\"5\"/>","circle-check-big":"<path d=\"M21.801 10A10 10 0 1 1 17 3.335\"/><path d=\"m9 11 3 3L22 4\"/>","smartphone-nfc":"<rect width=\"7\" height=\"12\" x=\"2\" y=\"6\" rx=\"2\"/><path d=\"M13 8.32a7.43 7.43 0 0 1 0 7.36\"/><path d=\"M16.46 6.21a11.76 11.76 0 0 1 0 11.58\"/><path d=\"M19.91 4.1a15.91 15.91 0 0 1 .01 15.8\"/>","delete":"<path d=\"M10 5a2 2 0 0 0-1.344.519l-6.328 5.74a1 1 0 0 0 0 1.481l6.328 5.741A2 2 0 0 0 10 19h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2z\"/><path d=\"m12 9 6 6\"/><path d=\"m18 9-6 6\"/>","ellipsis":"<circle cx=\"12\" cy=\"12\" r=\"1\"/><circle cx=\"19\" cy=\"12\" r=\"1\"/><circle cx=\"5\" cy=\"12\" r=\"1\"/>","cloud":"<path d=\"M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z\"/>","cloud-check":"<path d=\"m17 15-5.5 5.5L9 18\"/><path d=\"M5.516 16.07A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 3.501 7.327\"/>","cloud-off":"<path d=\"M10.94 5.274A7 7 0 0 1 15.71 10h1.79a4.5 4.5 0 0 1 4.222 6.057\"/><path d=\"M18.796 18.81A4.5 4.5 0 0 1 17.5 19H9A7 7 0 0 1 5.79 5.78\"/><path d=\"m2 2 20 20\"/>","cloud-upload":"<path d=\"M12 13v8\"/><path d=\"M5 16.75A7 7 0 1115.71 9h1.79a4.5 4.5 0 011.5 8.742\"/><path d=\"m9 16 3-3 3 3\"/>","lock":"<rect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\" ry=\"2\"/><path d=\"M7 11V7a5 5 0 0 1 10 0v4\"/>","fingerprint":"<path d=\"M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4\"/><path d=\"M14 13.12c0 2.38 0 6.38-1 8.88\"/><path d=\"M17.29 21.02c.12-.6.43-2.3.5-3.02\"/><path d=\"M2 12a10 10 0 0 1 18-6\"/><path d=\"M2 16h.01\"/><path d=\"M21.8 16c.2-2 .131-5.354 0-6\"/><path d=\"M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2\"/><path d=\"M8.65 22c.21-.66.45-1.32.57-2\"/><path d=\"M9 6.8a6 6 0 0 1 9 5.2v2\"/>","user":"<path d=\"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2\"/><circle cx=\"12\" cy=\"7\" r=\"4\"/>","log-out":"<path d=\"m16 17 5-5-5-5\"/><path d=\"M21 12H9\"/><path d=\"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4\"/>","mail":"<path d=\"m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7\"/><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\"/>","key-round":"<path d=\"M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z\"/><circle cx=\"16.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\"/>","eye":"<path d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>","eye-off":"<path d=\"M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49\"/><path d=\"M14.084 14.158a3 3 0 0 1-4.242-4.242\"/><path d=\"M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143\"/><path d=\"m2 2 20 20\"/>","building-2":"<path d=\"M10 12h4\"/><path d=\"M10 8h4\"/><path d=\"M14 21v-3a2 2 0 0 0-4 0v3\"/><path d=\"M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2\"/><path d=\"M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16\"/>","palette":"<path d=\"M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z\"/><circle cx=\"13.5\" cy=\"6.5\" r=\".5\" fill=\"currentColor\"/><circle cx=\"17.5\" cy=\"10.5\" r=\".5\" fill=\"currentColor\"/><circle cx=\"6.5\" cy=\"12.5\" r=\".5\" fill=\"currentColor\"/><circle cx=\"8.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\"/>","chart-column":"<path d=\"M3 3v16a2 2 0 0 0 2 2h16\"/><path d=\"M18 17V9\"/><path d=\"M13 17V5\"/><path d=\"M8 17v-3\"/>","refresh-cw":"<path d=\"M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8\"/><path d=\"M21 3v5h-5\"/><path d=\"M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16\"/><path d=\"M8 16H3v5\"/>","shield-check":"<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"/><path d=\"m9 12 2 2 4-4\"/>","ellipsis-vertical":"<circle cx=\"12\" cy=\"12\" r=\"1\"/><circle cx=\"12\" cy=\"5\" r=\"1\"/><circle cx=\"12\" cy=\"19\" r=\"1\"/>","maximize-2":"<path d=\"M15 3h6v6\"/><path d=\"m21 3-7 7\"/><path d=\"m3 21 7-7\"/><path d=\"M9 21H3v-6\"/>","image-plus":"<path d=\"M16 5h6\"/><path d=\"M19 2v6\"/><path d=\"M21 11.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7.5\"/><path d=\"m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21\"/><circle cx=\"9\" cy=\"9\" r=\"2\"/>","phone":"<path d=\"M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384\"/>","message-circle":"<path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"/>","map-pin":"<path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/>","globe":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\"/><path d=\"M2 12h20\"/>","id-card":"<path d=\"M13 19a4 4 0 00-8 0\"/><path d=\"M16 10h2\"/><path d=\"M16 14h2\"/><circle cx=\"9\" cy=\"12\" r=\"3\"/><rect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"2\"/>","contact":"<path d=\"M16 2v2\"/><path d=\"M7 21v-2a2 2 0 012-2h6a2 2 0 012 2v2\"/><path d=\"M8 2v2\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/>","badge-check":"<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"/><path d=\"m16 9-5.5 5.5L8 12\"/>","user-round":"<circle cx=\"12\" cy=\"8\" r=\"5\"/><path d=\"M20 21a8 8 0 0 0-16 0\"/>","building":"<path d=\"M12 10h.01\"/><path d=\"M12 14h.01\"/><path d=\"M12 6h.01\"/><path d=\"M16 10h.01\"/><path d=\"M16 14h.01\"/><path d=\"M16 6h.01\"/><path d=\"M8 10h.01\"/><path d=\"M8 14h.01\"/><path d=\"M8 6h.01\"/><path d=\"M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3\"/><rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"2\"/>","camera-off":"<path d=\"M14.564 14.558a3 3 0 1 1-4.122-4.121\"/><path d=\"m2 2 20 20\"/><path d=\"M20 20H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 .819-.175\"/><path d=\"M9.695 4.024A2 2 0 0 1 10.004 4h3.993a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v7.344\"/>"};
+const APP_VERSION='2.4.0';
+const ICONS={"handshake":"<path d=\"m11 17 2 2a1 1 0 1 0 3-3\"/><path d=\"m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4\"/><path d=\"m21 3 1 11h-2\"/><path d=\"M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3\"/><path d=\"M3 4h8\"/>","undo-2":"<path d=\"M9 14 4 9l5-5\"/><path d=\"M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11\"/>","file-warning":"<path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/>","utensils":"<path d=\"M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2\"/><path d=\"M7 2v20\"/><path d=\"M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7\"/>","bus":"<path d=\"M8 6v6\"/><path d=\"M15 6v6\"/><path d=\"M2 12h19.6\"/><path d=\"M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3\"/><circle cx=\"7\" cy=\"18\" r=\"2\"/><path d=\"M9 18h5\"/><circle cx=\"16\" cy=\"18\" r=\"2\"/>","plane":"<path d=\"M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z\"/>","house":"<path d=\"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8\"/><path d=\"M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"/>","zap":"<path d=\"M15.914 4a1.5 1.5 0 00-2.474-1.561l-9 9A1.5 1.5 0 005.5 14h4.002a.5.5 0 01.471.666L8.086 20a1.5 1.5 0 002.475 1.56l9-9A1.5 1.5 0 0018.5 10h-3.997a.5.5 0 01-.472-.667z\"/>","smartphone":"<rect x=\"6\" y=\"2\" width=\"12\" height=\"20\" rx=\"2\" ry=\"2\"/><path d=\"M12 18h.01\"/>","heart-pulse":"<path d=\"M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5\"/><path d=\"M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27\"/>","users":"<path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"/><path d=\"M16 3.128a4 4 0 0 1 0 7.744\"/><path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"/><circle cx=\"9\" cy=\"7\" r=\"4\"/>","graduation-cap":"<path d=\"M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z\"/><path d=\"M22 10v6\"/><path d=\"M6 12.5V16a6 3 0 0 0 12 0v-3.5\"/>","shirt":"<path d=\"M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z\"/>","ticket":"<path d=\"M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z\"/><path d=\"M13 5v2\"/><path d=\"M13 17v2\"/><path d=\"M13 11v2\"/>","credit-card":"<rect width=\"20\" height=\"14\" x=\"2\" y=\"5\" rx=\"2\"/><line x1=\"2\" x2=\"22\" y1=\"10\" y2=\"10\"/><path d=\"M6 14h2\"/>","fuel":"<path d=\"M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 4 0v-6.998a2 2 0 0 0-.59-1.42L18 5\"/><path d=\"M14 21V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v16\"/><path d=\"M2 21h13\"/><path d=\"M3 9h11\"/>","gift":"<path d=\"M12 7v14\"/><path d=\"M20 11v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8\"/><path d=\"M7.5 7a1 1 0 0 1 0-5A4.8 8 0 0 1 12 7a4.8 8 0 0 1 4.5-5 1 1 0 0 1 0 5\"/><rect x=\"3\" y=\"7\" width=\"18\" height=\"4\" rx=\"1\"/>","package":"<path d=\"M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z\"/><path d=\"M12 22V12\"/><polyline points=\"3.29 7 12 12 20.71 7\"/><path d=\"m7.5 4.27 9 5.15\"/>","briefcase":"<path d=\"M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16\"/><rect width=\"20\" height=\"14\" x=\"2\" y=\"6\" rx=\"2\"/>","hand-coins":"<path d=\"M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 17\"/><path d=\"m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9\"/><path d=\"m2 16 6 6\"/><circle cx=\"16\" cy=\"9\" r=\"2.9\"/><circle cx=\"6\" cy=\"5\" r=\"3\"/>","store":"<path d=\"M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5\"/><path d=\"M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244\"/><path d=\"M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05\"/>","trending-up":"<path d=\"M16 7h6v6\"/><path d=\"m22 7-8.5 8.5-5-5L2 17\"/>","car":"<path d=\"M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2\"/><circle cx=\"7\" cy=\"17\" r=\"2\"/><path d=\"M9 17h6\"/><circle cx=\"17\" cy=\"17\" r=\"2\"/>","baby":"<path d=\"M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5\"/><path d=\"M15 12h.01\"/><path d=\"M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1\"/><path d=\"M9 12h.01\"/>","dog":"<path d=\"M11.25 16.25h1.5L12 17z\"/><path d=\"M16 14v.5\"/><path d=\"M4.42 11.247A13.152 13.152 0 0 0 4 14.556C4 18.728 7.582 21 12 21s8-2.272 8-6.444a11.702 11.702 0 0 0-.493-3.309\"/><path d=\"M8 14v.5\"/><path d=\"M8.5 8.5c-.384 1.05-1.083 2.028-2.344 2.5-1.931.722-3.576-.297-3.656-1-.113-.994 1.177-6.53 4-7 1.923-.321 3.651.845 3.651 2.235A7.497 7.497 0 0 1 14 5.277c0-1.39 1.844-2.598 3.767-2.277 2.823.47 4.113 6.006 4 7-.08.703-1.725 1.722-3.656 1-1.261-.472-1.855-1.45-2.239-2.5\"/>","dumbbell":"<path d=\"M17.596 12.768a2 2 0 1 0 2.829-2.829l-1.768-1.767a2 2 0 0 0 2.828-2.829l-2.828-2.828a2 2 0 0 0-2.829 2.828l-1.767-1.768a2 2 0 1 0-2.829 2.829z\"/><path d=\"m2.5 21.5 1.4-1.4\"/><path d=\"m20.1 3.9 1.4-1.4\"/><path d=\"M5.343 21.485a2 2 0 1 0 2.829-2.828l1.767 1.768a2 2 0 1 0 2.829-2.829l-6.364-6.364a2 2 0 1 0-2.829 2.829l1.768 1.767a2 2 0 0 0-2.828 2.829z\"/><path d=\"m9.6 14.4 4.8-4.8\"/>","coffee":"<path d=\"M10 2v2\"/><path d=\"M14 2v2\"/><path d=\"M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1\"/><path d=\"M6 2v2\"/>","wallet":"<path d=\"M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1\"/><path d=\"M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4\"/>","landmark":"<path d=\"M10 18v-7\"/><path d=\"M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z\"/><path d=\"M14 18v-7\"/><path d=\"M18 18v-7\"/><path d=\"M3 22h18\"/><path d=\"M6 18v-7\"/>","banknote":"<rect width=\"20\" height=\"12\" x=\"2\" y=\"6\" rx=\"2\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/><path d=\"M6 12h.01M18 12h.01\"/>","piggy-bank":"<path d=\"M11 17h3v2a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-3a3.16 3.16 0 0 0 2-2h1a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1h-1a5 5 0 0 0-2-4V3a4 4 0 0 0-3.2 1.6l-.3.4H11a6 6 0 0 0-6 6v1a5 5 0 0 0 2 4v3a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1z\"/><path d=\"M16 10h.01\"/><path d=\"M2 8v1a2 2 0 0 0 2 2h1\"/>","receipt":"<path d=\"M12 17V7\"/><path d=\"M16 8h-6a2 2 0 0 0 0 4h4a2 2 0 0 1 0 4H8\"/><path d=\"M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z\"/>","camera":"<path d=\"M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z\"/><circle cx=\"12\" cy=\"13\" r=\"3\"/>","image":"<rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" ry=\"2\"/><circle cx=\"9\" cy=\"9\" r=\"2\"/><path d=\"m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21\"/>","paperclip":"<path d=\"m16 6-8.414 8.586a2 2 0 0 0 2.829 2.829l8.414-8.586a4 4 0 1 0-5.657-5.657l-8.379 8.551a6 6 0 1 0 8.485 8.485l8.379-8.551\"/>","calendar-plus":"<path d=\"M16 18h6\"/><path d=\"M16 2v3\"/><path d=\"M19 15v6\"/><path d=\"M21 11.5V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h8.3\"/><path d=\"M3 9h18\"/><path d=\"M8 2v3\"/>","plus":"<path d=\"M5 12h14\"/><path d=\"M12 5v14\"/>","search":"<path d=\"m21 21-4.34-4.34\"/><circle cx=\"11\" cy=\"11\" r=\"8\"/>","x":"<path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/>","trash-2":"<path d=\"M10 11v6\"/><path d=\"M14 11v6\"/><path d=\"M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6\"/><path d=\"M3 6h18\"/><path d=\"M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2\"/>","copy":"<rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\"/><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"/>","pencil":"<path d=\"M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z\"/><path d=\"m15 5 4 4\"/>","chevron-left":"<path d=\"m15 18-6-6 6-6\"/>","chevron-right":"<path d=\"m9 18 6-6-6-6\"/>","list":"<path d=\"M3 5h.01\"/><path d=\"M3 12h.01\"/><path d=\"M3 19h.01\"/><path d=\"M8 5h13\"/><path d=\"M8 12h13\"/><path d=\"M8 19h13\"/>","target":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"12\" r=\"6\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/>","settings-2":"<path d=\"M14 17H5\"/><path d=\"M19 7h-9\"/><circle cx=\"17\" cy=\"17\" r=\"3\"/><circle cx=\"7\" cy=\"7\" r=\"3\"/>","download":"<path d=\"M12 15V3\"/><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/><path d=\"m7 10 5 5 5-5\"/>","upload":"<path d=\"M12 3v12\"/><path d=\"m17 8-5-5-5 5\"/><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\"/>","file-spreadsheet":"<path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\"/><path d=\"M14 2v5a1 1 0 0 0 1 1h5\"/><path d=\"M8 13h2\"/><path d=\"M14 13h2\"/><path d=\"M8 17h2\"/><path d=\"M14 17h2\"/>","file-text":"<path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\"/><path d=\"M14 2v5a1 1 0 0 0 1 1h5\"/><path d=\"M10 9H8\"/><path d=\"M16 13H8\"/><path d=\"M16 17H8\"/>","share-2":"<circle cx=\"18\" cy=\"5\" r=\"3\"/><circle cx=\"6\" cy=\"12\" r=\"3\"/><circle cx=\"18\" cy=\"19\" r=\"3\"/><line x1=\"8.59\" x2=\"15.42\" y1=\"13.51\" y2=\"17.49\"/><line x1=\"15.41\" x2=\"8.59\" y1=\"6.51\" y2=\"10.49\"/>","sun":"<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2\"/><path d=\"M12 20v2\"/><path d=\"m4.93 4.93 1.41 1.41\"/><path d=\"m17.66 17.66 1.41 1.41\"/><path d=\"M2 12h2\"/><path d=\"M20 12h2\"/><path d=\"m6.34 17.66-1.41 1.41\"/><path d=\"m19.07 4.93-1.41 1.41\"/>","moon":"<path d=\"M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401\"/>","triangle-alert":"<path d=\"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3\"/><path d=\"M12 9v4\"/><path d=\"M12 17h.01\"/>","bell":"<path d=\"M10.268 21a2 2 0 0 0 3.464 0\"/><path d=\"M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326\"/>","check":"<path d=\"M20 6 9 17l-5-5\"/>","rotate-ccw":"<path d=\"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8\"/><path d=\"M3 3v5h5\"/>","info":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 16v-4\"/><path d=\"M12 8h.01\"/>","tag":"<path d=\"M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z\"/><circle cx=\"7.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\"/>","hammer":"<path d=\"m15 12-9.373 9.373a1 1 0 0 1-3.001-3L12 9\"/><path d=\"m18 15 4-4\"/><path d=\"m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172v-.344a2 2 0 0 0-.586-1.414l-1.657-1.657A6 6 0 0 0 12.516 3H9l1.243 1.243A6 6 0 0 1 12 8.485V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5\"/>","wrench":"<path d=\"M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z\"/>","beer":"<path d=\"M17 11h1a3 3 0 0 1 0 6h-1\"/><path d=\"M9 12v6\"/><path d=\"M13 12v6\"/><path d=\"M14 7.5c-1 0-1.44.5-3 .5s-2-.5-3-.5-1.72.5-2.5.5a2.5 2.5 0 0 1 0-5c.78 0 1.57.5 2.5.5S9.44 2 11 2s2 1.5 3 1.5 1.72-.5 2.5-.5a2.5 2.5 0 0 1 0 5c-.78 0-1.5-.5-2.5-.5Z\"/><path d=\"M5 8v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8\"/>","pill":"<path d=\"m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z\"/><path d=\"m8.5 8.5 7 7\"/>","tv":"<path d=\"m17 2-5 5-5-5\"/><rect width=\"20\" height=\"15\" x=\"2\" y=\"7\" rx=\"2\"/>","book-open":"<path d=\"M12 5v16\"/><path d=\"M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z\"/>","chart-pie":"<path d=\"M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z\"/><path d=\"M21.21 15.89A10 10 0 1 1 8 2.83\"/>","arrow-down-left":"<path d=\"M17 7 7 17\"/><path d=\"M17 17H7V7\"/>","arrow-up-right":"<path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/>","calendar-clock":"<path d=\"M16 2v3\"/><path d=\"M17 15.5v1.7l1 .625\"/><path d=\"M21 8.936V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h3.935\"/><path d=\"M3 9h9.873\"/><path d=\"M8 2v3\"/><circle cx=\"17\" cy=\"17\" r=\"5\"/>","circle-check-big":"<path d=\"M21.801 10A10 10 0 1 1 17 3.335\"/><path d=\"m9 11 3 3L22 4\"/>","smartphone-nfc":"<rect width=\"7\" height=\"12\" x=\"2\" y=\"6\" rx=\"2\"/><path d=\"M13 8.32a7.43 7.43 0 0 1 0 7.36\"/><path d=\"M16.46 6.21a11.76 11.76 0 0 1 0 11.58\"/><path d=\"M19.91 4.1a15.91 15.91 0 0 1 .01 15.8\"/>","delete":"<path d=\"M10 5a2 2 0 0 0-1.344.519l-6.328 5.74a1 1 0 0 0 0 1.481l6.328 5.741A2 2 0 0 0 10 19h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2z\"/><path d=\"m12 9 6 6\"/><path d=\"m18 9-6 6\"/>","ellipsis":"<circle cx=\"12\" cy=\"12\" r=\"1\"/><circle cx=\"19\" cy=\"12\" r=\"1\"/><circle cx=\"5\" cy=\"12\" r=\"1\"/>","cloud":"<path d=\"M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z\"/>","cloud-check":"<path d=\"m17 15-5.5 5.5L9 18\"/><path d=\"M5.516 16.07A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 3.501 7.327\"/>","cloud-off":"<path d=\"M10.94 5.274A7 7 0 0 1 15.71 10h1.79a4.5 4.5 0 0 1 4.222 6.057\"/><path d=\"M18.796 18.81A4.5 4.5 0 0 1 17.5 19H9A7 7 0 0 1 5.79 5.78\"/><path d=\"m2 2 20 20\"/>","cloud-upload":"<path d=\"M12 13v8\"/><path d=\"M5 16.75A7 7 0 1115.71 9h1.79a4.5 4.5 0 011.5 8.742\"/><path d=\"m9 16 3-3 3 3\"/>","lock":"<rect width=\"18\" height=\"11\" x=\"3\" y=\"11\" rx=\"2\" ry=\"2\"/><path d=\"M7 11V7a5 5 0 0 1 10 0v4\"/>","fingerprint":"<path d=\"M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4\"/><path d=\"M14 13.12c0 2.38 0 6.38-1 8.88\"/><path d=\"M17.29 21.02c.12-.6.43-2.3.5-3.02\"/><path d=\"M2 12a10 10 0 0 1 18-6\"/><path d=\"M2 16h.01\"/><path d=\"M21.8 16c.2-2 .131-5.354 0-6\"/><path d=\"M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2\"/><path d=\"M8.65 22c.21-.66.45-1.32.57-2\"/><path d=\"M9 6.8a6 6 0 0 1 9 5.2v2\"/>","user":"<path d=\"M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2\"/><circle cx=\"12\" cy=\"7\" r=\"4\"/>","log-out":"<path d=\"m16 17 5-5-5-5\"/><path d=\"M21 12H9\"/><path d=\"M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4\"/>","mail":"<path d=\"m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7\"/><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\"/>","key-round":"<path d=\"M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z\"/><circle cx=\"16.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\"/>","eye":"<path d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>","eye-off":"<path d=\"M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49\"/><path d=\"M14.084 14.158a3 3 0 0 1-4.242-4.242\"/><path d=\"M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143\"/><path d=\"m2 2 20 20\"/>","building-2":"<path d=\"M10 12h4\"/><path d=\"M10 8h4\"/><path d=\"M14 21v-3a2 2 0 0 0-4 0v3\"/><path d=\"M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2\"/><path d=\"M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16\"/>","palette":"<path d=\"M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z\"/><circle cx=\"13.5\" cy=\"6.5\" r=\".5\" fill=\"currentColor\"/><circle cx=\"17.5\" cy=\"10.5\" r=\".5\" fill=\"currentColor\"/><circle cx=\"6.5\" cy=\"12.5\" r=\".5\" fill=\"currentColor\"/><circle cx=\"8.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\"/>","chart-column":"<path d=\"M3 3v16a2 2 0 0 0 2 2h16\"/><path d=\"M18 17V9\"/><path d=\"M13 17V5\"/><path d=\"M8 17v-3\"/>","refresh-cw":"<path d=\"M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8\"/><path d=\"M21 3v5h-5\"/><path d=\"M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16\"/><path d=\"M8 16H3v5\"/>","shield-check":"<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"/><path d=\"m9 12 2 2 4-4\"/>","ellipsis-vertical":"<circle cx=\"12\" cy=\"12\" r=\"1\"/><circle cx=\"12\" cy=\"5\" r=\"1\"/><circle cx=\"12\" cy=\"19\" r=\"1\"/>","maximize-2":"<path d=\"M15 3h6v6\"/><path d=\"m21 3-7 7\"/><path d=\"m3 21 7-7\"/><path d=\"M9 21H3v-6\"/>","image-plus":"<path d=\"M16 5h6\"/><path d=\"M19 2v6\"/><path d=\"M21 11.5V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7.5\"/><path d=\"m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21\"/><circle cx=\"9\" cy=\"9\" r=\"2\"/>","phone":"<path d=\"M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384\"/>","message-circle":"<path d=\"M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719\"/>","map-pin":"<path d=\"M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/>","globe":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\"/><path d=\"M2 12h20\"/>","id-card":"<path d=\"M13 19a4 4 0 00-8 0\"/><path d=\"M16 10h2\"/><path d=\"M16 14h2\"/><circle cx=\"9\" cy=\"12\" r=\"3\"/><rect x=\"2\" y=\"5\" width=\"20\" height=\"14\" rx=\"2\"/>","contact":"<path d=\"M16 2v2\"/><path d=\"M7 21v-2a2 2 0 012-2h6a2 2 0 012 2v2\"/><path d=\"M8 2v2\"/><circle cx=\"12\" cy=\"10\" r=\"3\"/><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"/>","badge-check":"<path d=\"M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z\"/><path d=\"m16 9-5.5 5.5L8 12\"/>","user-round":"<circle cx=\"12\" cy=\"8\" r=\"5\"/><path d=\"M20 21a8 8 0 0 0-16 0\"/>","building":"<path d=\"M12 10h.01\"/><path d=\"M12 14h.01\"/><path d=\"M12 6h.01\"/><path d=\"M16 10h.01\"/><path d=\"M16 14h.01\"/><path d=\"M16 6h.01\"/><path d=\"M8 10h.01\"/><path d=\"M8 14h.01\"/><path d=\"M8 6h.01\"/><path d=\"M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3\"/><rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"2\"/>","camera-off":"<path d=\"M14.564 14.558a3 3 0 1 1-4.122-4.121\"/><path d=\"m2 2 20 20\"/><path d=\"M20 20H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 .819-.175\"/><path d=\"M9.695 4.024A2 2 0 0 1 10.004 4h3.993a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v7.344\"/>"};
 const FIREBASE_CONFIG={"apiKey": "AIzaSyAGZfRAW-xzQpwzeuZy3NUjrFsNVhvelZY", "authDomain": "gastos-zuma.firebaseapp.com", "projectId": "gastos-zuma", "storageBucket": "gastos-zuma.firebasestorage.app", "messagingSenderId": "882198723737", "appId": "1:882198723737:web:fdec3d8cac6f66c5f98c08"};
 const KEY='gastosZuma.v1',KEY_L='gastosZuma.local',KEY_SYNC='gastosZuma.sync',KEY_FB='gastosZuma.fbcfg';
 const ic=(n,c='')=>`<svg class="ico ${c}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[n]||''}</svg>`;
@@ -691,7 +750,7 @@ const blobToDataURL=b=>new Promise((res,rej)=>{const r=new FileReader();r.onload
 function dataURLtoBlob(u){const[h,b]=u.split(',');const mime=(h.match(/data:([^;]+)/)||[])[1]||'application/octet-stream';const bin=atob(b);const a=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);return new Blob([a],{type:mime})}
 function recodificar(blob,M,q){return new Promise((res,rej)=>{const url=URL.createObjectURL(blob);const img=new Image();img.onload=()=>{let w=img.naturalWidth,h=img.naturalHeight;const k=Math.min(1,M/Math.max(w,h));w=Math.round(w*k);h=Math.round(h*k);const cv=document.createElement('canvas');cv.width=w;cv.height=h;const cx=cv.getContext('2d');cx.fillStyle='#fff';cx.fillRect(0,0,w,h);cx.drawImage(img,0,0,w,h);URL.revokeObjectURL(url);cv.toBlob(b=>b?res(b):rej(new Error('No se pudo procesar la imagen')),'image/jpeg',q)};img.onerror=()=>{URL.revokeObjectURL(url);rej(new Error('Formato de imagen no compatible'))};img.src=url})}
 async function comprimir(file){if(file.type==='application/pdf')return{type:'pdf',blob:file,name:file.name||'comprobante.pdf'};return{type:'img',blob:await recodificar(file,1600,.74),name:file.name||'foto.jpg'}}
-async function fotoLocalONube(id){const m=S.movs.find(x=>x.id===id);let v=null;try{v=await idbGet(id)}catch(e){}
+async function fotoLocalONube(id){const m=fotoDueno(id);let v=null;try{v=await idbGet(id)}catch(e){}
  if(v&&v.blob&&(!m||!m.fotoV||v.v===m.fotoV))return v;
  if(Nube.activo()){const r=await Nube.getFoto(id);if(r&&r.blob){idbPut(id,r).catch(()=>{});return r}}
  return v&&v.blob?v:null}
@@ -726,6 +785,10 @@ const ordenar=arr=>arr.slice().sort((a,b)=>b.fecha.localeCompare(a.fecha)||(b.ts
 function diasRestantes(mes){if(mes!==mesActual())return 0;const d=new Date();const last=new Date(d.getFullYear(),d.getMonth()+1,0).getDate();return last-d.getDate()+1}
 function nivelPct(p){return p>=1?'bad':p>=.8?'warn':'ok'}
 function deudaInfo(d){
+ if(d.tipo==='prestamo'){const devs=(d.devs||[]).filter(x=>x&&x.id).slice().sort((a,b)=>String(a.fecha).localeCompare(String(b.fecha)));
+  const dev=r2(devs.reduce((s,x)=>s+(+x.monto||0),0));const tot=+d.total||0;const saldo=Math.max(0,r2(tot-dev));const fin=tot>0&&saldo<=.005;const prox=fin?null:(d.proximo||null);
+  const usos=ordenar(S.movs.filter(m=>m.prestamo===d.id));const usado=r2(usos.reduce((s,m)=>s+enMoneda(m,d.moneda),0));
+  return{pagos:[],devs,nReg:devs.length,pagado:dev,num:null,total:null,saldo,prox,dias:prox?diasEntre(hoy(),prox):null,fin,usos,usado}}
  const pagos=S.movs.filter(m=>m.deuda===d.id).sort((a,b)=>a.fecha.localeCompare(b.fecha));
  const nReg=pagos.length;const pagado=pagos.reduce((s,m)=>s+enMoneda(m,d.moneda),0);
  let num=null,total=null,saldo=null,prox=null,fin=false;
@@ -750,9 +813,9 @@ function alertas(){
  const a=[];const mes=mesActual();const pas=[],cerca=[];
  for(const c of catsLibro().filter(c=>c.tipo==='g'&&c.presu>0)){const g=gastoCat(c.id,mes);const p=g/c.presu;if(p>=1)pas.push({c,g,p});else if(p>=.8)cerca.push({c,g,p})}
  const lista=x=>x.map(y=>esc(y.c.nombre)).join(', ');
- for(const d of S.deudas){const i=deudaInfo(d);if(i.fin||i.dias==null)continue;const monto=d.tipo==='libre'?'':' · '+fmt(d.cuota,d.moneda);const lb=d.libro!==U.libro?` <span class="muted">(${esc(libroById(d.libro).nombre)})</span>`:'';
-  if(i.dias<0)a.push({n:'bad',icon:'bell',t:`<b>${esc(d.nombre)}</b>${lb} venció hace ${-i.dias} día${i.dias===-1?'':'s'}${monto}`,act:'verDeudas',v:d.libro});
-  else if(i.dias<=(d.aviso??3))a.push({n:i.dias<=1?'bad':'warn',icon:'bell',t:`<b>${esc(d.nombre)}</b>${lb} vence ${i.dias===0?'hoy':i.dias===1?'mañana':'en '+i.dias+' días'}${monto}`,act:'verDeudas',v:d.libro})}
+ for(const d of S.deudas){const i=deudaInfo(d);if(i.fin||i.dias==null)continue;const pr=esPres(d);const monto=d.tipo==='libre'?'':pr?' · saldo '+fmt(i.saldo,d.moneda):' · '+fmt(d.cuota,d.moneda);const lb=d.libro!==U.libro?` <span class="muted">(${esc(libroById(d.libro).nombre)})</span>`:'';const nom=esc(tituloDeuda(d));
+  if(i.dias<0)a.push({n:'bad',icon:pr?'hand-coins':'bell',t:`<b>${nom}</b>${lb} venció hace ${-i.dias} día${i.dias===-1?'':'s'}${monto}`,act:'verDeudas',v:d.libro});
+  else if(i.dias<=(d.aviso??3))a.push({n:i.dias<=1?'bad':'warn',icon:pr?'hand-coins':'bell',t:`<b>${nom}</b>${lb} vence ${i.dias===0?'hoy':i.dias===1?'mañana':'en '+i.dias+' días'}${monto}`,act:'verDeudas',v:d.libro})}
  if(pas.length===1)a.push({n:'bad',icon:'triangle-alert',t:`<b>${esc(pas[0].c.nombre)}</b>: te pasaste ${fmt(pas[0].g-pas[0].c.presu)} del presupuesto`,act:'tab',v:'presupuesto'});
  else if(pas.length>1)a.push({n:'bad',icon:'triangle-alert',t:`Te pasaste del presupuesto en <b>${pas.length} categorías</b>: ${lista(pas)}`,act:'tab',v:'presupuesto'});
  if(cerca.length===1)a.push({n:'warn',icon:'triangle-alert',t:`<b>${esc(cerca[0].c.nombre)}</b>: ya usaste el ${Math.round(cerca[0].p*100)}% del presupuesto`,act:'tab',v:'presupuesto'});
@@ -768,7 +831,7 @@ function atajos(){
 }
 
 /* ---------- Estado de interfaz ---------- */
-const U={tab:'inicio',mes:mesActual(),libro:'per',f:{q:'',tipo:'todos',cat:'',medio:'',etq:'',foto:false,todo:false},bar:null};
+const U={tab:'inicio',mes:mesActual(),libro:'per',f:{q:'',tipo:'todos',cat:'',medio:'',etq:'',foto:false,falta:false,todo:false},bar:null};
 let deferredPrompt=null;
 const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
 const oscuroSistema=()=>matchMedia('(prefers-color-scheme: dark)').matches;
@@ -795,7 +858,7 @@ function renderTop(){
  const on=$('#libros .lb.on');if(on&&S.libros.length>2){const c=$('#libros');const r=on.offsetLeft-c.offsetLeft;if(r<c.scrollLeft||r+on.offsetWidth>c.scrollLeft+c.clientWidth)c.scrollLeft=Math.max(0,r-12)}
 }
 function render(){
- aplicarFondo();
+ aplicarFondo();setTimeout(()=>refrescarPres(),0);
  if(!S.libros.some(l=>l.id===U.libro))U.libro='per';
  renderTop();
  const V={inicio:vInicio,movs:vMovs,presupuesto:vPresu,deudas:vDeudas,ajustes:vAjustes}[U.tab]||vInicio;
@@ -814,12 +877,12 @@ function movRow(m){
 }
 /* ---------- Detalle de movimiento ---------- */
 function htmlDetalle(m){
- const c=catById(m.cat),md=medioById(m.medio),lb=libroById(m.libro),d=m.deuda?S.deudas.find(x=>x.id===m.deuda):null;
+ const c=catById(m.cat),md=medioById(m.medio),lb=libroById(m.libro),d=m.deuda?S.deudas.find(x=>x.id===m.deuda):null,pr=m.prestamo?S.deudas.find(x=>x.id===m.prestamo):null;
  const filas=[['Fecha',fechaDia(m.fecha)],['Categoría',c.nombre],['Medio de pago',md?md.nombre:'—'],['Libro',lb.nombre],
   m.moneda==='USD'?['En soles',fmt(montoPEN(m))+' (T.C. '+(m.tc||S.cfg.tc)+')']:null,
-  m.tipo==='g'&&esEmp(m.libro)?['Comprobante',(CPT[m.cpt]||'Sin indicar')+(m.cptNum?' · '+m.cptNum:'')]:null,
+  m.tipo==='g'&&(esEmp(m.libro)||m.cpt)?['Comprobante',(CPT[m.cpt]||'Sin indicar')+(m.cptNum?' · '+m.cptNum:'')]:null,
   m.cpt==='F'?['IGV (crédito fiscal)',fmt(igvDe(m))]:null,
-  m.prov?['Proveedor',m.prov]:null,m.etq?['Etiqueta','#'+m.etq]:null,d?['Pago de',d.nombre]:null,m.nota?['Nota',m.nota]:null].filter(Boolean);
+  m.prov?['Proveedor',m.prov]:null,m.etq?['Etiqueta','#'+m.etq]:null,d?['Pago de',d.nombre]:null,pr?['Pagado con préstamo',(pr.acreedor||'')+(pr.nombre?' · '+pr.nombre:'')]:null,m.nota?['Nota',m.nota]:null].filter(Boolean);
  const foto=m.foto==='img'?`<button class="det-foto" data-a="zoomFoto" data-v="${m.id}" aria-label="Ver comprobante en grande"><span class="det-load">${ic('image-plus')}Cargando comprobante…</span><img id="detimg" alt="Comprobante"><span class="zoom">${ic('maximize-2')}</span></button>`
   :m.foto==='pdf'?`<div class="det-nofoto">${ic('file-text')}<b>Comprobante en PDF</b><div class="row2"><button class="btn" data-a="zoomFoto" data-v="${m.id}">${ic('share-2')} Abrir o compartir</button></div></div>`
   :`<div class="det-nofoto">${ic('receipt')}<span>Sin comprobante</span><div class="row2"><label class="btn">${ic('camera')} Tomar foto<input type="file" accept="image/*" capture="environment" class="hidden" data-f="fotoDet" data-v="${m.id}"></label><label class="btn">${ic('paperclip')} Archivo<input type="file" accept="image/*,application/pdf" class="hidden" data-f="fotoDet" data-v="${m.id}"></label></div></div>`;
@@ -873,9 +936,9 @@ function vInicio(){
  const gs=gastos(ms);
  if(esEmp()&&gs.length){
   const f=gs.filter(m=>m.cpt==='F'),sinC=gs.filter(m=>!m.cpt||m.cpt==='S'),otros=gs.filter(m=>m.cpt&&m.cpt!=='F'&&m.cpt!=='S');
-  const igv=f.reduce((s,m)=>s+igvDe(m),0);
+  const igv=f.reduce((s,m)=>s+igvDe(m),0);const fal=gs.filter(faltaArch);
   h+=`<section class="card"><h3>Comprobantes del mes</h3><div class="cpt"><div><small>Facturas</small><b class="num">${fmtK(sumPEN(f))}</b><em>${f.length} doc.</em></div><div><small>Boletas y otros</small><b class="num">${fmtK(sumPEN(otros))}</b><em>${otros.length} doc.</em></div><div><small>Sin comprobante</small><b class="num">${fmtK(sumPEN(sinC))}</b><em>${sinC.length} gasto${sinC.length===1?'':'s'}</em></div></div>
-  <div class="nota-igv">IGV de facturas (crédito fiscal): <b class="num">${fmt(igv)}</b>${sinC.length?` · ${sinC.length} gasto${sinC.length===1?'':'s'} sin comprobante no se pueden sustentar.`:''}</div></section>`;
+  <div class="nota-igv">IGV de facturas (crédito fiscal): <b class="num">${fmt(igv)}</b>${sinC.length?` · ${sinC.length} gasto${sinC.length===1?'':'s'} sin comprobante no se pueden sustentar.`:''}</div>${fal.length?`<button class="hlink warnl" data-a="verFaltan">${ic('file-warning')}<span><b>${fal.length}</b> comprobante${fal.length===1?'':'s'} sin foto ni PDF: súbelos</span>${ic('chevron-right')}</button>`:''}</section>`;
  }
  if(g>0){
   const by={};gs.forEach(m=>by[m.cat]=(by[m.cat]||0)+montoPEN(m));
@@ -931,6 +994,7 @@ function filtrar(){
  if(f.medio)arr=arr.filter(m=>m.medio===f.medio);
  if(f.etq)arr=arr.filter(m=>(m.etq||'')===f.etq);
  if(f.foto)arr=arr.filter(m=>m.foto);
+ if(f.falta)arr=arr.filter(faltaArch);
  const q=f.q.trim().toLowerCase();
  if(q)arr=arr.filter(m=>[m.det,m.etq,m.nota,m.prov,m.cptNum,catById(m.cat).nombre,(medioById(m.medio)||{}).nombre,String(m.monto)].join(' ').toLowerCase().includes(q));
  return ordenar(arr);
@@ -950,12 +1014,12 @@ function vMovs(){
  const ch=(v,l)=>`<button class="chip ${f.tipo===v?'on':''}" data-a="fTipo" data-v="${v}">${l}</button>`;
  return`<div class="search">${ic('search')}<input id="q" data-f="q" type="search" placeholder="Buscar detalle, proveedor, categoría…" value="${esc(f.q)}" autocomplete="off"></div>
  <div class="chips">${ch('todos','Todos')}${ch('g','Gastos')}${ch('i','Ingresos')}
- <button class="chip ${f.foto?'on':''}" data-a="fFoto">${ic('paperclip')}Con comprobante</button>
+ <button class="chip ${f.foto?'on':''}" data-a="fFoto">${ic('paperclip')}Con comprobante</button>${f.falta||movsLibro().some(faltaArch)?`<button class="chip ${f.falta?'on':''} ${f.falta?'':'warnc'}" data-a="fFalta">${ic('file-warning')}Falta foto o PDF</button>`:''}
  <select class="chip ${f.cat?'on':''}" data-f="fCat"><option value="">Categoría</option>${catsLibro().map(c=>`<option value="${c.id}" ${f.cat===c.id?'selected':''}>${esc(c.nombre)}</option>`).join('')}</select>
  <select class="chip ${f.medio?'on':''}" data-f="fMedio"><option value="">Medio de pago</option>${S.medios.map(m=>`<option value="${m.id}" ${f.medio===m.id?'selected':''}>${esc(m.nombre)}</option>`).join('')}</select>
  ${etqs.length?`<select class="chip ${f.etq?'on':''}" data-f="fEtq"><option value="">Etiqueta</option>${etqs.map(e=>`<option ${f.etq===e?'selected':''}>${esc(e)}</option>`).join('')}</select>`:''}
  <button class="chip ${f.todo?'on':''}" data-a="fTodo">${ic('calendar-clock')}${f.todo?'Todo el historial':'Solo '+esc(mesCorto(U.mes))}</button>
- ${(f.cat||f.medio||f.etq||f.foto||f.tipo!=='todos'||f.q)?`<button class="chip" data-a="fLimpiar">${ic('x')}Limpiar</button>`:''}</div>
+ ${(f.cat||f.medio||f.etq||f.foto||f.falta||f.tipo!=='todos'||f.q)?`<button class="chip" data-a="fLimpiar">${ic('x')}Limpiar</button>`:''}</div>
  <div id="movlist">${listaMovs()}</div>`;
 }
 function vPresu(){
@@ -980,21 +1044,24 @@ function vPresu(){
  h+=`<div class="sec-t">${con.length?'Sin presupuesto':'Categorías'}</div><div class="list">${sin.map(row).join('')}</div>`;
  return h;
 }
+const faltaArch=m=>m.tipo==='g'&&!!m.cpt&&m.cpt!=='S'&&!m.foto;
 function tieneHistoria(){const m=mesActual();return[1,2,3].some(k=>gastos(movsMes(shiftMes(m,-k))).length>0)}
-const TIPO_D={cuota:{l:'Cuotas fijas',i:'landmark'},fijo:{l:'Pago mensual fijo',i:'calendar-clock'},libre:{l:'Deuda sin cuotas',i:'hand-coins'}};
+const TIPO_D={cuota:{l:'Cuotas fijas',i:'landmark'},fijo:{l:'Pago mensual fijo',i:'calendar-clock'},libre:{l:'Deuda sin cuotas',i:'hand-coins'},prestamo:{l:'Préstamo',i:'handshake'}};
 function vDeudas(){
- const ds=S.deudas.filter(d=>d.libro===U.libro).map(d=>({d,i:deudaInfo(d)}));
- const act=ds.filter(x=>!x.i.fin).sort((a,b)=>(a.i.dias??9999)-(b.i.dias??9999));
- const fin=ds.filter(x=>x.i.fin);
- let totPEN=0,totUSD=0,mesPend=0,mesN=0;const mes=mesActual();
- for(const x of act){if(x.i.saldo!=null){if(x.d.moneda==='USD')totUSD+=x.i.saldo;else totPEN+=x.i.saldo}
-  if(x.i.prox&&x.d.tipo!=='libre'&&ymOf(x.i.prox)<=mes){mesPend+=aPEN(x.d.cuota,x.d.moneda);mesN++}}
+ const all=S.deudas.filter(d=>d.libro===U.libro).map(d=>({d,i:deudaInfo(d)}));
+ const ds=all.filter(x=>!esPres(x.d)),ps=all.filter(x=>esPres(x.d));
+ const act=ds.filter(x=>!x.i.fin).sort((a,b)=>(a.i.dias??9999)-(b.i.dias??9999));const fin=ds.filter(x=>x.i.fin);
+ const pAct=ps.filter(x=>!x.i.fin).sort((a,b)=>(a.i.dias??9999)-(b.i.dias??9999)||String(b.d.fecha).localeCompare(String(a.d.fecha)));const pFin=ps.filter(x=>x.i.fin);
+ let debe=0,teDeben=0,mesPend=0,mesN=0;const mes=mesActual();
+ for(const x of act){if(x.i.saldo!=null)debe+=aPEN(x.i.saldo,x.d.moneda);if(x.i.prox&&x.d.tipo!=='libre'&&ymOf(x.i.prox)<=mes){mesPend+=aPEN(x.d.cuota,x.d.moneda);mesN++}}
+ for(const x of pAct){if(x.d.dir==='dado')teDeben+=aPEN(x.i.saldo,x.d.moneda);else debe+=aPEN(x.i.saldo,x.d.moneda);if(x.i.prox&&ymOf(x.i.prox)<=mes&&x.d.dir!=='dado'){mesPend+=aPEN(x.i.saldo,x.d.moneda);mesN++}}
  let h='';
- if(ds.length)h+=`<section class="card dsum"><div><small>Debes en total</small><b class="num">${fmt(totPEN+totUSD*S.cfg.tc)}</b>${totUSD>0?`<em class="num">incluye ${fmt(totUSD,'USD')}</em>`:''}</div><div><small>Por pagar este mes</small><b class="num">${fmt(mesPend)}</b><em>${mesN} pago${mesN===1?'':'s'} pendiente${mesN===1?'':'s'}</em></div></section>`;
- h+=`<button class="btn-add" data-a="nuevaDeuda">${ic('plus')} Nueva deuda, cuota o pago fijo</button>`;
- if(!ds.length)h+=`<div class="list"><div class="empty">${ic('calendar-clock')}${esEmp()?'Registra aquí las cuotas de los volquetes, préstamos de la empresa o pagos fijos como alquiler de oficina.':'Registra aquí tus préstamos, tarjeta o pagos fijos como el alquiler.'} Te aviso antes de cada vencimiento.</div></div>`;
- h+=act.map(dCard).join('');
- if(fin.length)h+=`<details class="done"><summary>${ic('circle-check-big')} Pagadas (${fin.length})</summary>${fin.map(dCard).join('')}</details>`;
+ if(all.length)h+=`<section class="card dsum"><div><small>Debes en total</small><b class="num">${fmt(debe)}</b><em>deudas y préstamos</em></div><div><small>Por pagar este mes</small><b class="num">${fmt(mesPend)}</b><em>${mesN} pago${mesN===1?'':'s'} pendiente${mesN===1?'':'s'}</em></div>${teDeben>0?`<div><small>Te deben</small><b class="num" style="color:var(--inc)">${fmt(teDeben)}</b><em>préstamos que diste</em></div>`:''}</section>`;
+ h+=`<div class="dadd"><button class="btn-add" data-a="nuevaDeuda">${ic('plus')} Deuda o cuota</button><button class="btn-add pres" data-a="nuevoPrestamo">${ic('handshake')} Préstamo</button></div>`;
+ if(!all.length)h+=`<div class="list"><div class="empty">${ic('calendar-clock')}${esEmp()?'Registra aquí las cuotas de los volquetes, los pagos fijos como el alquiler de la oficina y los <b>préstamos</b> que recibe o da la empresa, con sus comprobantes y devoluciones.':'Registra aquí tus cuotas, pagos fijos como el alquiler y los <b>préstamos</b> que recibes o das, con sus comprobantes y devoluciones.'} Te aviso antes de cada vencimiento.</div></div>`;
+ if(pAct.length)h+=`<div class="sec-t">Préstamos</div>`+pAct.map(pCard).join('');
+ if(act.length){if(pAct.length)h+=`<div class="sec-t">Deudas y pagos fijos</div>`;h+=act.map(dCard).join('')}
+ if(fin.length||pFin.length)h+=`<details class="done"><summary>${ic('circle-check-big')} Pagadas y devueltas (${fin.length+pFin.length})</summary>${pFin.map(pCard).join('')}${fin.map(dCard).join('')}</details>`;
  return h;
 }
 function dCard({d,i}){
@@ -1091,7 +1158,7 @@ function toast(msg,n='',act){const t=$('#toast');t.className='toast show '+n;t.i
 let F=null;
 function abrirForm(o={}){
  const m=o.mov;const lid=m?m.libro:(o.libro||U.libro);
- F={id:m?m.id:null,libro:lid,tipo:m?m.tipo:(o.tipo||'g'),monto:m?String(m.monto):(o.monto!=null?String(o.monto):''),moneda:m?m.moneda:(o.moneda||'PEN'),cat:m?m.cat:(o.cat||null),catManual:!!(m||o.cat),medio:m?m.medio:(o.medio||L.lastMedio||'efectivo'),fecha:m?m.fecha:(o.fecha||hoy()),det:m?(m.det||''):(o.det||''),etq:m?(m.etq||''):(o.etq||''),nota:m?(m.nota||''):'',deuda:m?(m.deuda||null):(o.deuda||null),cpt:m?(m.cpt||''):(o.cpt||''),cptNum:m?(m.cptNum||''):'',prov:m?(m.prov||''):(o.prov||''),foto:m?(m.foto||null):null,fotoNueva:null,fotoQuitar:false,thumb:null,mas:!!(m&&(m.etq||m.nota))};
+ F={id:m?m.id:null,libro:lid,tipo:m?m.tipo:(o.tipo||'g'),monto:m?String(m.monto):(o.monto!=null?String(o.monto):''),moneda:m?m.moneda:(o.moneda||'PEN'),cat:m?m.cat:(o.cat||null),catManual:!!(m||o.cat),medio:m?m.medio:(o.medio||L.lastMedio||'efectivo'),fecha:m?m.fecha:(o.fecha||hoy()),det:m?(m.det||''):(o.det||''),etq:m?(m.etq||''):(o.etq||''),nota:m?(m.nota||''):'',deuda:m?(m.deuda||null):(o.deuda||null),cpt:m?(m.cpt||''):(o.cpt||''),prestamo:m?(m.prestamo||null):(o.prestamo||null),cptNum:m?(m.cptNum||''):'',prov:m?(m.prov||''):(o.prov||''),foto:m?(m.foto||null):null,fotoNueva:null,fotoQuitar:false,thumb:null,mas:!!(m&&(m.etq||m.nota))};
  if(!medioById(F.medio))F.medio=S.medios[0]?.id||'';
  const el=openSheet(`<div id="fwrap"></div>`,{onClose:()=>{if(F&&F.thumb)URL.revokeObjectURL(F.thumb);F=null}});
  renderForm();
@@ -1114,25 +1181,31 @@ function renderForm(){
  <div class="medios">${S.medios.map(m=>`<button class="mchip ${F.medio===m.id?'on':''}" data-a="fMedioSel" data-v="${m.id}">${ic(m.icon||'wallet')}${esc(m.nombre)}</button>`).join('')}</div>
  <input class="detin" id="fdet" list="dl-det" placeholder="${F.tipo==='g'?(emp?'¿En qué? — ej. Petróleo volquete, peones':'¿En qué? (opcional) — ej. Almuerzo, pasaje Lima'):'¿De dónde? (opcional)'}" value="${esc(F.det)}" autocomplete="off" enterkeyhint="done">
  <datalist id="dl-det">${dl.map(d=>`<option value="${esc(d)}">`).join('')}</datalist>
- ${emp&&F.tipo==='g'?'<div class="cptbox" id="cptbox"></div>':''}
+ ${F.tipo==='g'?'<div class="cptbox" id="cptbox"></div>':''}
  <div class="fx" id="fx"></div>
  <div class="mas ${F.mas?'':'hidden'}" id="mas">
   <label class="fld"><span>Etiqueta (para agrupar, ej. Viaje Lima dic${emp?', Obra Huanchos':''})</span><input id="fetq" list="dl-etq" value="${esc(F.etq)}" autocomplete="off"></label><datalist id="dl-etq">${de.map(d=>`<option value="${esc(d)}">`).join('')}</datalist>
   <label class="fld"><span>Nota</span><textarea id="fnota">${esc(F.nota)}</textarea></label>
  </div>
  ${deuda?`<div class="deudatag">${ic('credit-card')}<span>Pago de <b>${esc(deuda.nombre)}</b></span><button class="lnk" data-a="fDesvincular">Quitar</button></div>`:''}
+ <div id="prestag"></div>
  <div class="kp">${['1','2','3','4','5','6','7','8','9','.','0','del'].map(k=>`<button data-a="key" data-v="${k}" aria-label="${k==='del'?'Borrar':k}">${k==='del'?ic('delete'):k}</button>`).join('')}</div>
  <button class="save ${F.tipo==='i'?'ti':''}" data-a="guardarMov">${ic('check')} ${ed?'Guardar cambios':F.tipo==='g'?'Guardar gasto':'Guardar ingreso'}</button>`;
- updAmt();renderFx();
+ updAmt();renderFx();renderPresTag();
  const sel=$('#catgrid .cchip.on');if(sel){const g=$('#catgrid');g.scrollLeft=Math.max(0,sel.offsetLeft-g.offsetLeft-g.clientWidth/2+sel.clientWidth/2)}
 }
+function renderPresTag(){const w=$('#prestag');if(!w||!F)return;
+ const p=F.prestamo?S.deudas.find(x=>x.id===F.prestamo):null;
+ const ops=F.tipo==='g'?S.deudas.filter(x=>esPres(x)&&x.dir!=='dado'&&x.libro===F.libro&&(!deudaInfo(x).fin||x.id===F.prestamo)):[];
+ w.innerHTML=p&&F.tipo==='g'?`<div class="deudatag prestag">${ic('handshake')}<span>Pagado con el préstamo de <b>${esc(p.acreedor||'')}</b>${p.nombre?' · '+esc(p.nombre):''}</span><button class="lnk" data-a="fPresQuitar">Quitar</button></div>`
+  :ops.length?`<label class="fld presel"><span>${ic('handshake')} ¿Lo pagaste con un préstamo?</span><select id="fpres"><option value="">No</option>${ops.map(x=>`<option value="${x.id}">${esc((x.acreedor||'Préstamo')+(x.nombre?' · '+x.nombre:'')+' · '+fmt(x.total,x.moneda))}</option>`).join('')}</select></label>`:''}
 function guardarCamposForm(){if(!F)return;const v=id=>{const e=$('#'+id);return e?e.value:null};const d=v('fdet');if(d!=null)F.det=d;const e=v('fetq');if(e!=null)F.etq=e;const n=v('fnota');if(n!=null)F.nota=n;const c=v('fcptn');if(c!=null)F.cptNum=c;const p=v('fprov');if(p!=null)F.prov=p}
 function renderFx(){
  const fx=$('#fx');if(!fx||!F)return;
  const tieneFoto=(F.fotoNueva||(F.foto&&!F.fotoQuitar));
  const fotoChip=tieneFoto?`<button class="chip has" data-a="verFotoForm">${F.thumb?`<img class="thumb" src="${F.thumb}" alt="">`:ic('paperclip')}Comprobante</button><button class="chip" data-a="quitarFoto" aria-label="Quitar comprobante">${ic('x')}</button>`
   :`<label class="chip">${ic('camera')}Foto<input type="file" accept="image/*" capture="environment" class="hidden" data-f="foto"></label><label class="chip">${ic('paperclip')}Archivo<input type="file" accept="image/*,application/pdf" class="hidden" data-f="foto"></label>`;
- const bloque=esEmp(F.libro)&&F.tipo==='g';
+ const bloque=F.tipo==='g';
  fx.innerHTML=`<span class="chip">${ic('calendar-plus')}${esc(fechaRel(F.fecha))}<input type="date" data-f="fecha" value="${F.fecha}" aria-label="Fecha"></span>${bloque?'':fotoChip}<button class="chip ${F.mas?'on':''}" data-a="fMas">${ic('tag')}${bloque?'Etiqueta y nota':'Más'}</button>`;
  renderCpt();
 }
@@ -1174,14 +1247,14 @@ async function guardarMov(){
  const monto=r2(parseMonto(F.monto));
  if(!(monto>0)){const b=$('#amtbox');b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake');toast('Escribe el monto');return}
  if(!F.cat||!S.cats.some(c=>c.id===F.cat&&c.libro===F.libro)){const g=$('#catgrid');g.classList.remove('shake');void g.offsetWidth;g.classList.add('shake');toast('Elige una categoría');return}
- if(esEmp(F.libro)&&F.tipo==='g'&&F.cpt&&F.cpt!=='S'&&!(F.fotoNueva||(F.foto&&!F.fotoQuitar))){
+ if(F.tipo==='g'&&F.cpt&&F.cpt!=='S'&&!(F.fotoNueva||(F.foto&&!F.fotoQuitar))){
   const r=await preguntar({titulo:'Falta la foto o el PDF',texto:`Marcaste <b>${esc(CPT[F.cpt])}</b>. Súbela para tenerla guardada en la app y en tus reportes.`,ok:`${ic('upload')} Subirla ahora`,no:'Guardar sin archivo'});
   if(r!=='no'){if(r==='ok'){const b=$('#cptbox');if(b){b.scrollIntoView({block:'center',behavior:'smooth'});b.classList.remove('pulse');void b.offsetWidth;b.classList.add('pulse')}}return}
   if(!F)return}
  const isNew=!F.id;const id=F.id||uid();const prev=isNew?null:S.movs.find(x=>x.id===id);
  const tc=F.moneda==='USD'?((prev&&prev.moneda==='USD'&&prev.tc)?prev.tc:S.cfg.tc):null;
- const emp=esEmp(F.libro)&&F.tipo==='g';
- const mov={id,libro:F.libro,tipo:F.tipo,fecha:F.fecha,monto,moneda:F.moneda,tc,cat:F.cat,medio:F.medio,det:F.det.trim(),etq:F.etq.trim(),nota:F.nota.trim(),deuda:F.tipo==='g'?(F.deuda||null):null,cpt:emp?F.cpt:'',cptNum:emp&&F.cpt&&F.cpt!=='S'?F.cptNum.trim():'',prov:emp?F.prov.trim():'',foto:F.foto||null,fotoV:prev?(prev.fotoV||null):null,ts:prev?prev.ts:Date.now()};
+ const emp=F.tipo==='g';const pres=F.tipo==='g'&&F.prestamo&&S.deudas.some(x=>x.id===F.prestamo)?F.prestamo:null;
+ const mov={id,libro:F.libro,tipo:F.tipo,fecha:F.fecha,monto,moneda:F.moneda,tc,cat:F.cat,medio:F.medio,det:F.det.trim(),etq:F.etq.trim(),nota:F.nota.trim(),deuda:F.tipo==='g'?(F.deuda||null):null,prestamo:pres,cpt:emp?F.cpt:'',cptNum:emp&&F.cpt&&F.cpt!=='S'?F.cptNum.trim():'',prov:emp?F.prov.trim():'',foto:F.foto||null,fotoV:prev?(prev.fotoV||null):null,ts:prev?prev.ts:Date.now()};
  let fotoParaNube=null,borrarFotoNube=false;
  try{if(F.fotoNueva){const fv=Date.now();const fo={...F.fotoNueva,v:fv};await idbPut(id,fo);mov.foto=fo.type;mov.fotoV=fv;fotoParaNube=fo}else if(F.fotoQuitar){await idbDel(id);mov.foto=null;mov.fotoV=null;borrarFotoNube=true}}
  catch(e){toast('No se pudo guardar el comprobante: '+esc(e.message||e),'bad');mov.foto=prev?prev.foto:null}
@@ -1229,7 +1302,7 @@ async function sugerir(){
 function formDeuda(id){
  const d=id?S.deudas.find(x=>x.id===id):{tipo:'cuota',moneda:'PEN',aviso:3,libro:U.libro};
  const el=openSheet(`<div class="sh-h"><h3>${id?'Editar':'Nueva'} deuda o pago · ${esc(libroById(d.libro).nombre)}</h3><button class="xbtn" data-a="closeTop">${ic('x')}</button></div>
- <div class="fld"><div class="seg" id="dtipo">${Object.entries(TIPO_D).map(([k,v])=>`<button class="${d.tipo===k?'on':''}" data-a="dTipo" data-v="${k}">${v.l.replace('Pago mensual fijo','Pago fijo').replace('Deuda sin cuotas','Sin cuotas')}</button>`).join('')}</div><small class="hint" id="dhint"></small></div>
+ <div class="fld"><div class="seg" id="dtipo">${Object.entries(TIPO_D).filter(([k])=>k!=='prestamo').map(([k,v])=>`<button class="${d.tipo===k?'on':''}" data-a="dTipo" data-v="${k}">${v.l.replace('Pago mensual fijo','Pago fijo').replace('Deuda sin cuotas','Sin cuotas')}</button>`).join('')}</div><small class="hint" id="dhint"></small></div>
  <label class="fld"><span>Nombre</span><input id="dn" value="${esc(d.nombre||'')}" placeholder="${esEmp(d.libro)?'Ej. Cuota volquete Shacman 1':'Ej. Préstamo personal'}"></label>
  <label class="fld"><span>A quién se le paga (opcional)</span><input id="da" value="${esc(d.acreedor||'')}" placeholder="Ej. Banco, financiera, persona"></label>
  <div class="grid2"><label class="fld"><span>Moneda</span><select id="dm"><option value="PEN" ${d.moneda==='PEN'?'selected':''}>Soles (S/)</option><option value="USD" ${d.moneda==='USD'?'selected':''}>Dólares (US$)</option></select></label>
@@ -1273,7 +1346,7 @@ function pagarDeuda(id){
 }
 function gcalURL(d){
  const i=deudaInfo(d);const base=i.prox||hoy();const f=base.replace(/-/g,'');const f2=toISO(new Date(parseISO(base).getTime()+864e5+3600e3)).replace(/-/g,'');
- const p=new URLSearchParams({action:'TEMPLATE',text:`Pagar: ${d.nombre}`,dates:`${f}/${f2}`,details:`${d.tipo==='libre'?'Saldo '+fmt(i.saldo,d.moneda):fmt(d.cuota,d.moneda)}${d.acreedor?' — '+d.acreedor:''}\nRegistrado en Gastos ZUMA (${libroById(d.libro).nombre})`});
+ const p=new URLSearchParams({action:'TEMPLATE',text:esPres(d)?tituloDeuda(d):`Pagar: ${d.nombre}`,dates:`${f}/${f2}`,details:`${d.tipo==='libre'||esPres(d)?'Saldo '+fmt(i.saldo,d.moneda):fmt(d.cuota,d.moneda)}${d.acreedor?' — '+d.acreedor:''}\nRegistrado en Gastos ZUMA (${libroById(d.libro).nombre})`});
  if(d.tipo==='cuota'&&i.total)p.set('recur',`RRULE:FREQ=MONTHLY;COUNT=${Math.max(1,i.total-i.num)}`);else if(d.tipo==='fijo')p.set('recur','RRULE:FREQ=MONTHLY');
  return'https://calendar.google.com/calendar/render?'+p.toString();
 }
@@ -1284,7 +1357,7 @@ function icsTodo(){
  let n=0;
  for(const d of S.deudas){const i=deudaInfo(d);if(i.fin||!i.prox)continue;n++;
   const f=i.prox.replace(/-/g,'');const f2=toISO(new Date(parseISO(i.prox).getTime()+864e5+3600e3)).replace(/-/g,'');const av=Math.max(1,d.aviso??3);
-  lines.push('BEGIN:VEVENT',`UID:${d.id}@gastos-zuma`,`DTSTAMP:${now}`,`DTSTART;VALUE=DATE:${f}`,`DTEND;VALUE=DATE:${f2}`,`SUMMARY:${e('Pagar: '+d.nombre)}`,`DESCRIPTION:${e((d.tipo==='libre'?'Saldo '+fmt(i.saldo,d.moneda):fmt(d.cuota,d.moneda))+(d.acreedor?' — '+d.acreedor:'')+' · '+libroById(d.libro).nombre)}`);
+  lines.push('BEGIN:VEVENT',`UID:${d.id}@gastos-zuma`,`DTSTAMP:${now}`,`DTSTART;VALUE=DATE:${f}`,`DTEND;VALUE=DATE:${f2}`,`SUMMARY:${e(esPres(d)?tituloDeuda(d):'Pagar: '+d.nombre)}`,`DESCRIPTION:${e((d.tipo==='libre'||esPres(d)?'Saldo '+fmt(i.saldo,d.moneda):fmt(d.cuota,d.moneda))+(d.acreedor?' — '+d.acreedor:'')+' · '+libroById(d.libro).nombre)}`);
   if(d.tipo==='cuota'&&i.total)lines.push(`RRULE:FREQ=MONTHLY;COUNT=${Math.max(1,i.total-i.num)}`);else if(d.tipo==='fijo')lines.push('RRULE:FREQ=MONTHLY');
   lines.push('BEGIN:VALARM','ACTION:DISPLAY',`DESCRIPTION:${e('Vence: '+d.nombre)}`,`TRIGGER:-P${av-1}DT15H`,'END:VALARM','BEGIN:VALARM','ACTION:DISPLAY',`DESCRIPTION:${e('Hoy vence: '+d.nombre)}`,'TRIGGER:PT8H','END:VALARM','END:VEVENT')}
  lines.push('END:VCALENDAR');
@@ -1304,6 +1377,168 @@ function verPagos(id){
  openSheet(`<div class="sh-h"><h3>Pagos · ${esc(d.nombre)}</h3><button class="xbtn" data-a="closeTop">${ic('x')}</button></div>
  ${i.pagos.length?`<div class="list" style="box-shadow:none" id="pagoslist">${i.pagos.slice().reverse().map(movRow).join('')}</div><p class="muted" style="font-size:13px">Total pagado: <b class="num" style="color:var(--ink)">${fmt(i.pagado,d.moneda)}</b></p>`:`<div class="empty">${ic('receipt')}Aún no registras pagos de esta deuda.</div>`}`);
 }
+
+/* ---------- Préstamos ---------- */
+const DIR_P={
+ recibido:{l:'Me prestaron',quien:'¿Quién te prestó?',ph:'Ej. Juan Pérez, socio, banco',como:'¿Cómo lo recibiste?',de:'de',dev:'Devolviste',ic:'arrow-down-left',c:'#B45309'},
+ dado:{l:'Yo presté',quien:'¿A quién le prestaste?',ph:'Ej. María, trabajador, otra empresa',como:'¿Cómo lo entregaste?',de:'a',dev:'Te devolvió',ic:'arrow-up-right',c:'#0E7490'}};
+const esPres=d=>!!d&&d.tipo==='prestamo';
+const medioNom=m=>m?(m.id==='banco'?'Transferencia':m.nombre):'—';
+function tituloDeuda(d){return esPres(d)?(d.dir==='dado'?'Cobrar préstamo a ':'Devolver préstamo a ')+(d.acreedor||'')+(d.nombre?' ('+d.nombre+')':''):d.nombre}
+function fotoDueno(id){const m=S.movs.find(x=>x.id===id);if(m)return m;
+ for(const d of S.deudas){if(!esPres(d))continue;if(d.id===id)return d;const v=(d.devs||[]).find(x=>x.id===id);if(v)return v}return null}
+function duenosFoto(){const r=[];S.movs.forEach(m=>{if(m.foto)r.push(m.id)});
+ S.deudas.forEach(d=>{if(!esPres(d))return;if(d.foto)r.push(d.id);(d.devs||[]).forEach(x=>{if(x&&x.foto)r.push(x.id)})});return r}
+function badgeP(d,i){const vb=d.dir==='dado'?'Cobrar':'Devolver';
+ if(i.fin)return{n:'ok',t:'Devuelto'};
+ if(i.dias!=null&&i.dias<0)return{n:'bad',t:`Pasó la fecha hace ${-i.dias} d`};
+ if(i.dias===0)return{n:'bad',t:vb+' hoy'};
+ if(i.dias!=null&&i.dias<=(d.aviso??3))return{n:'warn',t:i.dias===1?vb+' mañana':`${vb} en ${i.dias} días`};
+ return{n:i.pagado>0?'warn':'',t:i.pagado>0?'Devuelto en parte':'Pendiente'};
+}
+function pCard({d,i}){
+ const D=DIR_P[d.dir]||DIR_P.recibido;const b=badgeP(d,i);const md=medioById(d.medio);const pct=d.total>0?Math.min(100,i.pagado/d.total*100):0;
+ const info=[fechaCorta(d.fecha),medioNom(md),d.foto?'con comprobante':'sin comprobante',i.usos.length?`${i.usos.length} gasto${i.usos.length===1?'':'s'}`:null].filter(Boolean).join(' · ');
+ return`<article class="dcard pcard" data-a="verPrestamo" data-v="${d.id}" role="button" tabindex="0"><div class="dtop"><span class="cic" style="--c:${D.c}">${ic(D.ic)}</span><div class="dt"><b>${esc(d.acreedor||'Préstamo')}</b><small>${esc([D.l,d.nombre].filter(Boolean).join(' · '))}</small></div><span class="badge ${b.n}">${b.t}</span></div>
+ <div class="dmid"><div><small>Monto</small><b class="num">${fmt(d.total,d.moneda)}</b></div><div><small>${D.dev}</small><b class="num">${fmt(i.pagado,d.moneda)}</b></div><div><small>Saldo</small><b class="num">${fmt(i.saldo,d.moneda)}</b></div></div>
+ <div class="dprog"><div class="pbar sm"><i class="ok" style="width:${pct.toFixed(1)}%"></i></div><small>${esc(info)}</small></div>
+ <div class="dact">${i.fin?'':`<button class="btn pri" data-a="nuevaDev" data-v="${d.id}">${ic('undo-2')} Registrar devolución</button>`}${d.dir!=='dado'?`<button class="btn" data-a="gastoPres" data-v="${d.id}">${ic('receipt')} Gasto</button>`:''}<button class="btn icon" data-a="verPrestamo" data-v="${d.id}" aria-label="Ver detalle">${ic('chevron-right')}</button></div></article>`;
+}
+/* Bloque para adjuntar foto o PDF (préstamo y devolución) */
+const tieneArch=a=>!!(a&&(a.fotoNueva||(a.foto&&!a.fotoQuitar)));
+function ayudaArch(medio){return medio==='efectivo'?'Foto del recibo o constancia firmada (opcional)':medio==='yape'||medio==='plin'?'Captura de la operación de '+(medio==='yape'?'Yape':'Plin'):medio==='banco'?'Constancia de la transferencia':'Foto o PDF de la operación'}
+function renderArch(el){
+ const a=el._arch;const box=$('.archbox',el);if(!a||!box)return;const ok=tieneArch(a);const tipo=a.fotoNueva?a.fotoNueva.type:a.foto;const pide=a.medio!=='efectivo';
+ box.classList.toggle('falta',pide&&!ok);box.classList.toggle('listo',ok);
+ box.innerHTML=`<div class="cpt-h">${ic('receipt')}<b>${esc(a.titulo)}</b><small>${ok?'Adjunto '+ic('check'):pide?'Falta la foto o el PDF':'Opcional'}</small></div><p class="arch-ay">${esc(ayudaArch(a.medio))}</p>
+ ${ok?`<div class="cpt-file"><button type="button" class="cpt-prev" data-a="archVer">${a.thumb?`<img src="${a.thumb}" alt="">`:`<span class="pdfi">${ic(tipo==='pdf'?'file-text':'image')}</span>`}<span><b>Comprobante adjunto</b><small>${tipo==='pdf'?'PDF':'Foto'} · toca para ver</small></span></button><label class="xbtn" aria-label="Cambiar archivo">${ic('upload')}<input type="file" accept="image/*,application/pdf" class="hidden" data-f="arch"></label><button type="button" class="xbtn" data-a="archQuitar" aria-label="Quitar archivo" style="color:var(--bad)">${ic('trash-2')}</button></div>`
+ :`<div class="cpt-up"><label>${ic('camera')}<span>Tomar foto</span><input type="file" accept="image/*" capture="environment" class="hidden" data-f="arch"></label><label>${ic('upload')}<span>Subir foto o PDF</span><input type="file" accept="image/*,application/pdf" class="hidden" data-f="arch"></label></div>`}`;
+}
+function prepArch(el,{id,foto,fotoV,medio,titulo}){el._arch={id,foto:foto||null,fotoV:fotoV||null,fotoNueva:null,fotoQuitar:false,thumb:null,medio,titulo};renderArch(el);
+ if(id&&foto==='img')fotoLocalONube(id).then(v=>{if(v&&v.blob&&el._arch&&!el._arch.fotoNueva&&el.isConnected){el._arch.thumb=URL.createObjectURL(v.blob);renderArch(el)}}).catch(()=>{})}
+async function guardarArch(a,id,obj){
+ if(a.fotoNueva){const fv=Date.now();const fo={...a.fotoNueva,v:fv};await idbPut(id,fo);obj.foto=fo.type;obj.fotoV=fv;return()=>Nube.putFoto(id,fo)}
+ if(a.fotoQuitar){await idbDel(id).catch(()=>{});obj.foto=null;obj.fotoV=null;return()=>Nube.delFoto(id)}
+ return()=>{}}
+async function pedirArch(el,a,que){
+ if(tieneArch(a)||a.medio==='efectivo')return true;
+ const r=await preguntar({titulo:'Falta el comprobante',texto:`Lo hiciste por <b>${esc(medioNom(medioById(a.medio)))}</b>. Sube la captura o la constancia para tener ${que} sustentado.`,ok:`${ic('upload')} Subirlo ahora`,no:'Guardar sin archivo'});
+ if(r==='no')return true;
+ if(r==='ok'){const b=$('.archbox',el);if(b){b.scrollIntoView({block:'center',behavior:'smooth'});b.classList.remove('pulse');void b.offsetWidth;b.classList.add('pulse')}}
+ return false}
+function medChips(sel,act){return S.medios.map(m=>`<button type="button" class="mchip ${sel===m.id?'on':''}" data-a="${act}" data-v="${m.id}">${ic(m.icon||'wallet')}${esc(medioNom(m))}</button>`).join('')}
+function formPrestamo(id){
+ const d0=id?S.deudas.find(x=>x.id===id):null;
+ const d=d0||{tipo:'prestamo',dir:'recibido',libro:U.libro,moneda:'PEN',fecha:hoy(),medio:L.lastMedio||'efectivo',aviso:3};
+ const nombres=[...new Set(S.deudas.filter(esPres).map(x=>x.acreedor).filter(Boolean))].slice(0,40);
+ const para=[...new Set(S.deudas.filter(esPres).map(x=>x.nombre).filter(Boolean))].slice(0,40);
+ const D=DIR_P[d.dir]||DIR_P.recibido;
+ const el=openSheet(`<div class="sh-h"><button class="xbtn" data-a="closeTop" aria-label="Cerrar">${ic('x')}</button><h3>${id?'Editar préstamo':'Nuevo préstamo'}</h3></div>
+ <div class="fld"><span>¿Qué pasó?</span><div class="seg pdir" id="pdir">${Object.entries(DIR_P).map(([k,v])=>`<button type="button" class="${d.dir===k?'on':''}" data-a="pDir" data-v="${k}">${ic(v.ic)}${v.l}</button>`).join('')}</div></div>
+ <div class="fld"><span id="plibl">${d.dir==='dado'?'¿De dónde salió el dinero?':'¿Para quién fue el préstamo?'}</span><div class="plib" id="plib">${S.libros.map(l=>`<button type="button" class="plb ${d.libro===l.id?'on':''} ${esEmpL(l)?'emp':''}" data-a="pLib" data-v="${l.id}">${avatarHTML(l,'xs')}<span><b>${esc(l.nombre)}</b><small>${esEmpL(l)?'Empresa':'Personal'}</small></span></button>`).join('')}</div></div>
+ <div class="pmonto"><label class="fld"><span>¿Cuánto fue?</span><input id="pm" inputmode="decimal" value="${d.total||''}" placeholder="0.00" autocomplete="off"></label><label class="fld"><span>Moneda</span><select id="pmo"><option value="PEN" ${d.moneda==='PEN'?'selected':''}>Soles</option><option value="USD" ${d.moneda==='USD'?'selected':''}>Dólares</option></select></label></div>
+ <label class="fld"><span id="pql">${D.quien}</span><input id="pa" list="dl-pa" value="${esc(d.acreedor||'')}" placeholder="${D.ph}" autocomplete="off" autocapitalize="words"></label><datalist id="dl-pa">${nombres.map(n=>`<option value="${esc(n)}">`).join('')}</datalist>
+ <label class="fld"><span>¿Para qué es?</span><input id="pn" list="dl-pn" value="${esc(d.nombre||'')}" placeholder="Ej. Combustible de la camioneta, planilla de la obra" autocomplete="off"></label><datalist id="dl-pn">${para.map(n=>`<option value="${esc(n)}">`).join('')}</datalist>
+ <label class="fld"><span>Fecha del préstamo</span><input id="pf" type="date" value="${d.fecha||hoy()}"></label>
+ <div class="fld"><span id="pmdl">${D.como}</span><div class="medios wrap" id="pmed">${medChips(d.medio,'pMed')}</div></div>
+ <div class="cptbox archbox"></div>
+ <div class="grid2" style="margin-top:12px"><label class="fld"><span>Devolver hasta (opcional)</span><input id="pp" type="date" value="${d.proximo||''}"></label><label class="fld"><span>Avisarme</span><select id="pav">${[1,2,3,5,7].map(n=>`<option value="${n}" ${(d.aviso??3)===n?'selected':''}>${n} día${n>1?'s':''} antes</option>`).join('')}</select></label></div>
+ <label class="fld"><span>Nota (opcional)</span><input id="pno" value="${esc(d.notas||'')}" placeholder="Ej. Sin intereses, acuerdo de palabra"></label>
+ <button class="save" data-a="guardarPrestamo" data-v="${id||''}">${ic('check')} Guardar préstamo</button>`,{onClose:()=>{const a=el._arch;if(a&&a.thumb)setTimeout(()=>URL.revokeObjectURL(a.thumb),400)}});
+ el._p={dir:d.dir,libro:d.libro,medio:d.medio};
+ prepArch(el,{id:d0?d0.id:null,foto:d0&&d0.foto,fotoV:d0&&d0.fotoV,medio:d.medio,titulo:'Comprobante del préstamo'});
+ return el;
+}
+function actPres(el){const p=el._p;const D=DIR_P[p.dir];
+ $$('#pdir button',el).forEach(b=>b.classList.toggle('on',b.dataset.v===p.dir));$$('#plib .plb',el).forEach(b=>b.classList.toggle('on',b.dataset.v===p.libro));
+ $$('#pmed .mchip',el).forEach(b=>b.classList.toggle('on',b.dataset.v===p.medio));
+ $('#pql',el).textContent=D.quien;$('#plibl',el).textContent=p.dir==='dado'?'¿De dónde salió el dinero?':'¿Para quién fue el préstamo?';$('#pa',el).placeholder=D.ph;$('#pmdl',el).textContent=D.como;el._arch.medio=p.medio;renderArch(el)}
+async function guardarPrestamo(v){
+ const el=topSheet();const p=el._p;if(!p)return;const g=s=>$(s,el).value;
+ const total=r2(parseMonto(g('#pm')));if(!(total>0)){toast('Escribe cuánto fue el préstamo');$('#pm',el).focus();return}
+ const acreedor=g('#pa').trim();if(!acreedor){toast(p.dir==='dado'?'Escribe a quién le prestaste':'Escribe quién te prestó');$('#pa',el).focus();return}
+ const prev=v?S.deudas.find(x=>x.id===v):null;
+ if(prev){const dev=(prev.devs||[]).reduce((s,x)=>s+(+x.monto||0),0);if(total+.005<dev){toast(`El monto no puede ser menor a lo ya devuelto (${fmt(dev,prev.moneda)})`,'bad');return}}
+ if(!await pedirArch(el,el._arch,'el préstamo'))return;
+ const id=v||uid();
+ const d={...(prev||{}),id,tipo:'prestamo',dir:p.dir,libro:p.libro,nombre:g('#pn').trim(),acreedor,moneda:g('#pmo'),total,fecha:g('#pf')||hoy(),medio:p.medio,proximo:g('#pp')||'',aviso:+g('#pav'),notas:g('#pno').trim(),devs:prev?(prev.devs||[]):[],cuota:0,nCuotas:0,previas:0,creada:prev?(prev.creada||Date.now()):Date.now()};
+ let subir=()=>{};try{subir=await guardarArch(el._arch,id,d)}catch(e){toast('No se pudo guardar el comprobante: '+esc(e.message||e),'bad')}
+ const k=S.deudas.findIndex(x=>x.id===id);if(k>=0)S.deudas[k]=d;else S.deudas.push(d);
+ L.lastMedio=p.medio;saveLocal();if(!save())return;Nube.deuda(d);subir();pedirPersistencia();
+ await closeTop();if(d.libro!==U.libro){U.libro=d.libro;L.libro=d.libro;saveLocal()}
+ if(U.tab!=='deudas')irTab('deudas');render();refrescarPres(id);
+ toast(prev?'Préstamo actualizado':`Préstamo registrado: ${fmt(total,d.moneda)} ${DIR_P[d.dir].de} ${esc(acreedor)}`,'ok');
+}
+function verPrestamo(id){const d=S.deudas.find(x=>x.id===id);if(!d)return;const el=openSheet(`<div id="pwrap" data-id="${id}"></div>`);refrescarPres(id);return el}
+function refrescarPres(id){const w=$('#pwrap');if(!w||(id&&w.dataset.id!==id))return;const d=S.deudas.find(x=>x.id===w.dataset.id);if(!d){closeTop();return}w.innerHTML=htmlPrestamo(d);cargarPThumbs(w);setTimeout(()=>cargarThumbs(w),0)}
+function htmlPrestamo(d){
+ const i=deudaInfo(d);const D=DIR_P[d.dir]||DIR_P.recibido;const md=medioById(d.medio);const b=badgeP(d,i);const pct=d.total>0?Math.min(100,i.pagado/d.total*100):0;
+ const filas=[['Para qué',d.nombre||'—'],[d.dir==='dado'?'Salió de':'Para quién',libroById(d.libro).nombre+(esEmpL(libroById(d.libro))?' (empresa)':' (personal)')],['Fecha',fechaDia(d.fecha)],[d.dir==='dado'?'Entregado por':'Recibido por',medioNom(md)],d.proximo?['Devolver hasta',fechaDia(d.proximo)]:null,d.notas?['Nota',d.notas]:null].filter(Boolean);
+ const arch=d.foto==='img'?`<button class="det-foto" data-a="archAbrir" data-v="${d.id}" aria-label="Ver comprobante"><span class="det-load">${ic('image-plus')}Cargando comprobante…</span><img data-pthumb="${d.id}" alt="Comprobante del préstamo"><span class="zoom">${ic('maximize-2')}</span></button>`
+  :d.foto==='pdf'?`<div class="det-nofoto">${ic('file-text')}<b>Comprobante en PDF</b><div class="row2"><button class="btn" data-a="archAbrir" data-v="${d.id}">${ic('share-2')} Abrir o compartir</button></div></div>`
+  :`<div class="det-nofoto falta">${ic('file-warning')}<b>Falta el comprobante del préstamo</b><span>${esc(ayudaArch(d.medio))}</span><div class="row2"><label class="btn">${ic('camera')} Tomar foto<input type="file" accept="image/*" capture="environment" class="hidden" data-f="archDirecto" data-v="${d.id}"></label><label class="btn">${ic('upload')} Foto o PDF<input type="file" accept="image/*,application/pdf" class="hidden" data-f="archDirecto" data-v="${d.id}"></label></div></div>`;
+ const devs=i.devs.slice().reverse();
+ const devRow=x=>{const m=medioById(x.medio);return`<div class="mov" role="button" tabindex="0" data-a="editDev" data-v="${d.id}|${x.id}">${x.foto==='img'?`<span class="mthumb" style="--c:${D.c}"><span class="ph">${ic('undo-2')}</span><img data-pthumb="${x.id}" alt=""></span>`:`<span class="cic" style="--c:${D.c}">${ic(x.foto==='pdf'?'file-text':'undo-2')}</span>`}<span class="mt"><b>Devolución</b><small>${esc([fechaCorta(x.fecha),medioNom(m),x.foto?'con comprobante':'sin comprobante',x.nota||null].filter(Boolean).join(' · '))}</small></span><span class="ma num">${fmt(x.monto,d.moneda)}</span></div>`};
+ return`<div class="sh-h"><button class="xbtn" data-a="closeTop" aria-label="Cerrar">${ic('x')}</button><h3>Préstamo</h3><button class="xbtn" data-a="menuPres" data-v="${d.id}" aria-label="Opciones">${ic('ellipsis-vertical')}</button></div>
+ <div class="p-hero" style="--c:${D.c}"><div class="p-top"><span class="p-dir">${ic(D.ic)}${D.l}</span><span class="badge ${b.n}">${b.t}</span></div><b class="num p-amt">${fmt(d.total,d.moneda)}</b><span class="p-who">${D.de==='de'?'De':'A'} <b>${esc(d.acreedor||'—')}</b></span>
+ <div class="pbar"><i class="ok" style="width:${pct.toFixed(1)}%"></i></div><div class="p-nums"><span>${D.dev} <b class="num">${fmt(i.pagado,d.moneda)}</b></span><span>Saldo <b class="num">${fmt(i.saldo,d.moneda)}</b></span></div></div>
+ <div class="det-list">${filas.map(([k,v])=>`<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join('')}</div>
+ <div class="sec-t">Comprobante del préstamo</div>${arch}
+ ${d.dir!=='dado'?`<div class="sec-t p-sec">En qué se usó <small class="num">${fmt(i.usado,d.moneda)} de ${fmt(d.total,d.moneda)}</small></div>
+ ${i.usos.length?`<div class="list p-list">${i.usos.map(movRow).join('')}</div>`:`<p class="muted p-vacio">Registra aquí los gastos que pagaste con este préstamo (por ejemplo, combustible de la camioneta) con su factura o boleta.</p>`}
+ <button class="btn-add" data-a="gastoPres" data-v="${d.id}">${ic('plus')} Registrar gasto con este préstamo</button>`:''}
+ <div class="sec-t p-sec">Devoluciones <small>${i.devs.length?`${i.devs.length} · ${fmt(i.pagado,d.moneda)}`:''}</small></div>
+ ${devs.length?`<div class="list p-list">${devs.map(devRow).join('')}</div>`:`<p class="muted p-vacio">${d.dir==='dado'?'Aún no te devuelve nada.':'Aún no registras devoluciones.'}</p>`}
+ ${i.fin?`<div class="p-fin">${ic('circle-check-big')} Préstamo devuelto por completo</div>`:`<button class="save" data-a="nuevaDev" data-v="${d.id}">${ic('undo-2')} Registrar devolución</button>`}`;
+}
+async function cargarPThumbs(root){for(const img of $$('img[data-pthumb]',root)){const id=img.dataset.pthumb;const o=fotoDueno(id);const k=id+':'+((o&&o.fotoV)||0);let url=THUMBS.get(k);
+ if(!url){const v=await fotoLocalONube(id).catch(()=>null);if(!v||!v.blob||v.type!=='img'){const l=img.parentElement.querySelector('.det-load');if(l)l.innerHTML=`${ic('cloud-off')}El comprobante está en otro equipo y no hay conexión`;continue}url=URL.createObjectURL(v.blob);THUMBS.set(k,url)}
+ if(!img.isConnected)continue;img.onload=()=>img.parentElement.classList.add('ok');img.src=url}}
+function formDev(pid,did){
+ const d=S.deudas.find(x=>x.id===pid);if(!d)return;const i=deudaInfo(d);const x=did?(d.devs||[]).find(y=>y.id===did):null;const D=DIR_P[d.dir]||DIR_P.recibido;
+ const max=r2(i.saldo+(x?+x.monto:0));
+ const el=openSheet(`<div class="sh-h"><button class="xbtn" data-a="closeTop" aria-label="Cerrar">${ic('x')}</button><h3>${x?'Editar devolución':'Registrar devolución'}</h3></div>
+ <div class="p-mini" style="--c:${D.c}">${ic(D.ic)}<span>${d.dir==='dado'?`<b>${esc(d.acreedor)}</b> te devuelve`:`Le devuelves a <b>${esc(d.acreedor)}</b>`}${d.nombre?' · '+esc(d.nombre):''}<small>Préstamo de ${fmt(d.total,d.moneda)} · saldo ${fmt(max,d.moneda)}</small></span></div>
+ <div class="grid2"><label class="fld"><span>Monto devuelto</span><input id="vm" inputmode="decimal" value="${x?x.monto:(max||'')}" placeholder="0.00" autocomplete="off"></label><label class="fld"><span>Fecha</span><input id="vf" type="date" value="${x?x.fecha:hoy()}"></label></div>
+ <div class="fld"><span>¿Cómo se devolvió?</span><div class="medios wrap" id="vmed">${medChips(x?x.medio:(d.medio||'efectivo'),'vMed')}</div></div>
+ <div class="cptbox archbox"></div>
+ <label class="fld" style="margin-top:12px"><span>Nota (opcional)</span><input id="vno" value="${esc(x?x.nota||'':'')}"></label>
+ ${x?`<button class="btn ghost-d w" data-a="delDev" data-v="${pid}|${x.id}" style="margin-bottom:4px">${ic('trash-2')} Eliminar esta devolución</button>`:''}
+ <button class="save" data-a="guardarDev" data-v="${pid}|${x?x.id:''}">${ic('check')} Guardar devolución</button>`,{onClose:()=>{const a=el._arch;if(a&&a.thumb)setTimeout(()=>URL.revokeObjectURL(a.thumb),400)}});
+ el._v={medio:x?x.medio:(d.medio||'efectivo'),max};
+ prepArch(el,{id:x?x.id:null,foto:x&&x.foto,fotoV:x&&x.fotoV,medio:el._v.medio,titulo:'Comprobante de la devolución'});
+ setTimeout(()=>{const m=$('#vm',el);if(m&&!x)m.select()},280);
+ return el;
+}
+async function guardarDev(v){
+ const[pid,did]=String(v).split('|');const el=topSheet();const d=S.deudas.find(x=>x.id===pid);if(!d||!el._v)return;
+ const monto=r2(parseMonto($('#vm',el).value));if(!(monto>0)){toast('Escribe cuánto se devolvió');$('#vm',el).focus();return}
+ if(monto>el._v.max+.005){toast(`Es más que el saldo pendiente (${fmt(el._v.max,d.moneda)})`,'bad');return}
+ if(!await pedirArch(el,el._arch,'la devolución'))return;
+ const devs=(d.devs||[]).slice();const k=did?devs.findIndex(y=>y.id===did):-1;
+ const x={...(k>=0?devs[k]:{}),id:did||uid(),fecha:$('#vf',el).value||hoy(),monto,medio:el._v.medio,nota:$('#vno',el).value.trim()};
+ let subir=()=>{};try{subir=await guardarArch(el._arch,x.id,x)}catch(e){toast('No se pudo guardar el comprobante: '+esc(e.message||e),'bad')}
+ if(k>=0)devs[k]=x;else devs.push(x);d.devs=devs;
+ if(!save())return;Nube.deuda(d);subir();
+ await closeTop();render();refrescarPres(pid);
+ const i=deudaInfo(d);toast(i.fin?'¡Préstamo devuelto por completo!':`Devolución guardada · saldo ${fmt(i.saldo,d.moneda)}`,'ok');
+}
+async function delDev(v){const[pid,did]=String(v).split('|');const d=S.deudas.find(x=>x.id===pid);if(!d)return;const x=(d.devs||[]).find(y=>y.id===did);if(!x)return;
+ const ok=await confirmar({titulo:'Eliminar devolución',texto:`¿Eliminar la devolución de <b>${fmt(x.monto,d.moneda)}</b> del ${esc(fechaCorta(x.fecha))}?`,ok:'Eliminar',peligro:true});if(!ok)return;
+ d.devs=(d.devs||[]).filter(y=>y.id!==did);if(x.foto){idbDel(did).catch(()=>{});Nube.delFoto(did)}save();Nube.deuda(d);await closeTop();render();refrescarPres(pid);toast('Devolución eliminada')}
+function menuPres(id){const d=S.deudas.find(x=>x.id===id);if(!d)return;const i=deudaInfo(d);
+ openSheet(`<div class="sh-h"><h3>Préstamo · ${esc(d.acreedor||'')}</h3><button class="xbtn" data-a="closeTop">${ic('x')}</button></div><div class="menu">
+ <button class="row" data-a="editPres" data-v="${id}">${ic('pencil')}<span class="rt">Editar datos del préstamo</span></button>
+ ${d.dir!=='dado'?`<button class="row" data-a="gastoPresM" data-v="${id}">${ic('receipt')}<span class="rt">Registrar gasto con este préstamo</span></button>`:''}
+ ${i.prox?`<button class="row" data-a="gcal" data-v="${id}">${ic('calendar-plus')}<span class="rt">Recordatorio en Google Calendar</span></button>`:''}
+ <button class="row bad" data-a="delPres" data-v="${id}">${ic('trash-2')}<span class="rt">Eliminar préstamo<small>Se borran sus devoluciones; los gastos quedan en tus movimientos</small></span></button></div>`)}
+async function delPres(id){const d=S.deudas.find(x=>x.id===id);if(!d)return;
+ const ok=await confirmar({titulo:'Eliminar préstamo',texto:`¿Eliminar el préstamo ${DIR_P[d.dir].de} <b>${esc(d.acreedor||'')}</b> por ${fmt(d.total,d.moneda)} y sus ${(d.devs||[]).length} devoluciones?`,ok:'Eliminar',peligro:true});if(!ok)return;
+ for(const k of[d.id,...(d.devs||[]).map(x=>x.id)]){idbDel(k).catch(()=>{});Nube.delFoto(k)}
+ S.deudas=S.deudas.filter(x=>x.id!==id);S.movs.forEach(m=>{if(m.prestamo===id){m.prestamo=null;Nube.mov(m)}});save();Nube.deudaDel(id);
+ while(STACK.length&&STACK[STACK.length-1].querySelector('#pwrap'))await closeTop();render();toast('Préstamo eliminado')}
+function gastoPres(id){const d=S.deudas.find(x=>x.id===id);if(!d)return;
+ abrirForm({tipo:'g',libro:d.libro,prestamo:id,det:d.nombre||'',moneda:d.moneda})}
 
 /* ---------- Libros, categorías y medios ---------- */
 /* ---------- Perfiles: datos completos de cada libro ---------- */
@@ -1453,9 +1688,17 @@ async function exportarExcel(todo){
   if(emp){const f=gastos(arr).filter(m=>m.cpt==='F');res.push([],['Facturas',r2(sumPEN(f))],['IGV de facturas (crédito fiscal)',r2(f.reduce((s,m)=>s+igvDe(m),0))],['Gastos sin comprobante',r2(sumPEN(gastos(arr).filter(m=>!m.cpt||m.cpt==='S')))])}
   const ws2=X.utils.aoa_to_sheet(res);ws2['!cols']=[{wch:32},{wch:14},{wch:22},{wch:12}];numFmt(X,ws2,[1,2],res.length);X.utils.book_append_sheet(wb,ws2,'Resumen');
   const dl=S.deudas.filter(d=>d.libro===U.libro);
-  if(dl.length){const dr=[['Nombre','Tipo','A quién','Moneda','Cuota / monto','Cuotas pagadas','Total cuotas','Próximo pago','Saldo','Pagado en la app']];
-   dl.forEach(d=>{const i=deudaInfo(d);dr.push([d.nombre,TIPO_D[d.tipo].l,d.acreedor||'',d.moneda,d.cuota||'',i.num??'',i.total||'',i.fin?'Pagada':(i.prox||''),i.saldo??'',r2(i.pagado)])});
+  if(dl.length){const dr=[['Nombre','Tipo','A quién / de quién','Moneda','Cuota / monto','Cuotas pagadas','Total cuotas','Próximo pago','Saldo','Pagado o devuelto']];
+   dl.forEach(d=>{const i=deudaInfo(d);if(esPres(d))dr.push([d.nombre||'Préstamo',d.dir==='dado'?'Préstamo dado':'Préstamo recibido',d.acreedor||'',d.moneda,d.total||'','','',i.fin?'Devuelto':(i.prox||''),i.saldo??'',r2(i.pagado)]);else dr.push([d.nombre,TIPO_D[d.tipo].l,d.acreedor||'',d.moneda,d.cuota||'',i.num??'',i.total||'',i.fin?'Pagada':(i.prox||''),i.saldo??'',r2(i.pagado)])});
    const ws3=X.utils.aoa_to_sheet(dr);ws3['!cols']=[{wch:26},{wch:16},{wch:18},{wch:7},{wch:13},{wch:13},{wch:11},{wch:13},{wch:13},{wch:15}];numFmt(X,ws3,[4,8,9],dr.length);X.utils.book_append_sheet(wb,ws3,'Deudas')}
+  const pl=dl.filter(esPres);
+  if(pl.length){const pr=[['Fecha','Movimiento','Persona','Para qué','Medio','Monto','Moneda','Comprobante','Saldo del préstamo']];
+   pl.forEach(d=>{const i=deudaInfo(d);const D=DIR_P[d.dir]||DIR_P.recibido;
+    pr.push([parseISO(d.fecha),D.l,d.acreedor||'',d.nombre||'',medioNom(medioById(d.medio)),d.total,d.moneda,d.foto?'Sí':'Falta','']);
+    i.usos.slice().reverse().forEach(m=>pr.push([parseISO(m.fecha),'Gasto con el préstamo',d.acreedor||'',(m.det||catById(m.cat).nombre)+(m.cpt&&m.cpt!=='S'?' · '+CPT[m.cpt]+(m.cptNum?' '+m.cptNum:''):''),medioNom(medioById(m.medio)),m.monto,m.moneda,m.foto?'Sí':(m.cpt&&m.cpt!=='S'?'Falta':'No'),'']));
+    i.devs.forEach((x,k)=>{const sal=r2((+d.total||0)-i.devs.slice(0,k+1).reduce((s,y)=>s+(+y.monto||0),0));pr.push([parseISO(x.fecha),'Devolución',d.acreedor||'',x.nota||'',medioNom(medioById(x.medio)),x.monto,d.moneda,x.foto?'Sí':'Falta',Math.max(0,sal)])});
+    pr.push([])});
+   const ws4=X.utils.aoa_to_sheet(pr);ws4['!cols']=[{wch:11},{wch:21},{wch:20},{wch:32},{wch:14},{wch:12},{wch:7},{wch:12},{wch:15}];numFmt(X,ws4,[5,8],pr.length);X.utils.book_append_sheet(wb,ws4,'Préstamos')}
   const out=X.write(wb,{type:'array',bookType:'xlsx'});
   const name=`Gastos_ZUMA_${nombreArchivo(lb.nombre)}_${todo?'historial_'+hoy():U.mes}.xlsx`;
   entregar(new Blob([out],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}),name,'Excel listo',`${esc(lb.nombre)} · ${todo?`todo el historial: ${arr.length} movimientos`:`${esc(mesNombre(U.mes,true))}: ${arr.length} movimientos`}.`);
@@ -1488,8 +1731,8 @@ async function exportarPDF(conFotos){
   doc.autoTable({...tstyle,startY:64,head:[['Categoría','Gastado (S/)','Presupuesto (S/)','% del presupuesto','% del gasto']],body:catRows,columnStyles:{1:{halign:'right'},2:{halign:'right'},3:{halign:'right'},4:{halign:'right'}},
    didParseCell:c=>{if(c.section==='body'&&c.column.index===3){const p=parseInt(c.cell.raw);if(p>=100){c.cell.styles.textColor=[180,35,24];c.cell.styles.fontStyle='bold'}else if(p>=80){c.cell.styles.textColor=[168,100,0];c.cell.styles.fontStyle='bold'}}}});
   const act=S.deudas.filter(d=>d.libro===U.libro).map(d=>({d,i:deudaInfo(d)})).filter(x=>!x.i.fin);
-  if(act.length){let y=doc.lastAutoTable.finalY+9;if(y>255){doc.addPage();y=20}doc.setFont('helvetica','bold');doc.setFontSize(11);doc.text('Deudas y pagos pendientes',12,y);
-   doc.autoTable({...tstyle,startY:y+3,head:[['Nombre','Tipo','Próximo pago','Cuota','Saldo','Avance']],body:act.map(({d,i})=>[d.nombre+(d.acreedor?' ('+d.acreedor+')':''),TIPO_D[d.tipo].l,i.prox?fechaCorta(i.prox):'—',d.tipo==='libre'?'—':fmt(d.cuota,d.moneda),i.saldo!=null?fmt(i.saldo,d.moneda):'—',d.tipo==='cuota'?i.num+' de '+i.total:d.tipo==='fijo'?i.nReg+' pagados':fmt(i.pagado,d.moneda)+' pagado']),columnStyles:{3:{halign:'right'},4:{halign:'right'}}})}
+  if(act.length){let y=doc.lastAutoTable.finalY+9;if(y>255){doc.addPage();y=20}doc.setFont('helvetica','bold');doc.setFontSize(11);doc.text('Deudas, préstamos y pagos pendientes',12,y);
+   doc.autoTable({...tstyle,startY:y+3,head:[['Nombre','Tipo','Próximo pago','Cuota / monto','Saldo','Avance']],body:act.map(({d,i})=>esPres(d)?[(d.nombre||'Préstamo')+' ('+(d.acreedor||'')+')',d.dir==='dado'?'Préstamo dado':'Préstamo recibido',i.prox?fechaCorta(i.prox):'—',fmt(d.total,d.moneda),fmt(i.saldo,d.moneda),fmt(i.pagado,d.moneda)+' devuelto']:[d.nombre+(d.acreedor?' ('+d.acreedor+')':''),TIPO_D[d.tipo].l,i.prox?fechaCorta(i.prox):'—',d.tipo==='libre'?'—':fmt(d.cuota,d.moneda),i.saldo!=null?fmt(i.saldo,d.moneda):'—',d.tipo==='cuota'?i.num+' de '+i.total:d.tipo==='fijo'?i.nReg+' pagados':fmt(i.pagado,d.moneda)+' pagado']),columnStyles:{3:{halign:'right'},4:{halign:'right'}}})}
   let y=doc.lastAutoTable.finalY+9;if(y>250){doc.addPage();y=20}doc.setFont('helvetica','bold');doc.setFontSize(11);doc.text('Detalle de movimientos',12,y);
   const filas=ordenar(arr).reverse();
   const det=m=>(m.det||'')+(emp&&m.prov?' — '+m.prov:'')+(m.etq?' #'+m.etq:'')+(m.foto?' (c)':'');
@@ -1514,7 +1757,7 @@ async function exportarPDF(conFotos){
 /* ---------- Respaldo ---------- */
 async function respaldo(){
  try{toast('Preparando respaldo…');const fotos={};for(const[k,v]of await idbEntries()){if(v&&v.blob)fotos[k]={type:v.type,name:v.name||'',v:v.v||null,data:await blobToDataURL(v.blob)}}
-  if(Nube.activo()){for(const m of S.movs){if(m.foto&&!fotos[m.id]){try{const v=await Nube.getFoto(m.id);if(v)fotos[m.id]={type:v.type,name:v.name||'',data:await blobToDataURL(v.blob)}}catch(e){}}}}
+  if(Nube.activo()){for(const k of duenosFoto()){if(!fotos[k]){try{const v=await Nube.getFoto(k);if(v)fotos[k]={type:v.type,name:v.name||'',data:await blobToDataURL(v.blob)}}catch(e){}}}}
   const j={app:'gastos-zuma',version:APP_VERSION,exportado:new Date().toISOString(),state:S,fotos};
   const el=entregar(new Blob([JSON.stringify(j)],{type:'application/json'}),`respaldo-gastos-zuma-${hoy()}.json`,'Respaldo listo',`${S.movs.length} movimientos de ${S.libros.length} libros y ${Object.keys(fotos).length} comprobantes. Guárdalo en Drive o envíatelo por WhatsApp.`);el._backup=true;
  }catch(e){toast('No se pudo crear el respaldo: '+esc(e.message||e),'bad')}
@@ -1591,7 +1834,7 @@ const Nube={
   if(leido)await this.driver.set('meta','config',this.cfgData());else this.cfgPendiente=true;
   if(S.movs.length)await this.driver.setMany('movs',S.movs.map(m=>({id:m.id,data:sanear(m)})));
   if(S.deudas.length)await this.driver.setMany('deudas',S.deudas.map(d=>({id:d.id,data:sanear(d)})));
-  if(S.movs.some(m=>m.foto)){for(const[k,v]of await idbEntries().catch(()=>[])){if(S.movs.some(m=>m.id===k&&m.foto))await this.putFoto(k,v,true)}}
+  const own=new Set(duenosFoto());if(own.size){for(const[k,v]of await idbEntries().catch(()=>[])){if(own.has(k))await this.putFoto(k,v,true)}}
   SY.subido=true;SY.ultima=Date.now();saveSync();save();
   if(tiene)toast('Listo: tus datos ya están en tu cuenta','ok');
  },
@@ -1614,7 +1857,7 @@ const Nube={
   for(const c of changes){if(c.type==='removed')continue;const d=c.data||{};const t=updMs(d.upd);if(!c.pending&&t>(SY.last[col]||0))SY.last[col]=t;
    if(col==='meta'){if(c.id==='config'&&!c.pending){const antes=JSON.stringify(this.cfgData());this.aplicarCfg(d,false);if(JSON.stringify(this.cfgData())!==antes)cambio=true}continue}
    const arr=col==='movs'?S.movs:S.deudas;const i=arr.findIndex(x=>x.id===c.id);
-   if(d.del){if(i>=0){arr.splice(i,1);cambio=true;if(col==='movs')idbDel(c.id).catch(()=>{})}continue}
+   if(d.del){if(i>=0){if(col==='movs')idbDel(c.id).catch(()=>{});else if(esPres(arr[i]))[arr[i].id,...(arr[i].devs||[]).map(x=>x.id)].forEach(k=>idbDel(k).catch(()=>{}));arr.splice(i,1);cambio=true}continue}
    const o={...d};delete o.upd;delete o.del;o.id=c.id;if(col==='movs'&&!o.libro)o.libro='per';
    if(i>=0){if(!igual(arr[i],o)){arr[i]=o;cambio=true}}else{arr.push(o);cambio=true}
   }
@@ -1754,7 +1997,7 @@ async function olvidePin(){
 /* ---------- Acciones ---------- */
 const A={
  tab:v=>irTab(v),
- libro:v=>{if(U.libro===v){verPerfil(v);return}U.libro=v;L.libro=v;saveLocal();U.f={q:'',tipo:'todos',cat:'',medio:'',etq:'',foto:false,todo:U.f.todo};U.bar=null;render()},
+ libro:v=>{if(U.libro===v){verPerfil(v);return}U.libro=v;L.libro=v;saveLocal();U.f={q:'',tipo:'todos',cat:'',medio:'',etq:'',foto:false,falta:false,todo:U.f.todo};U.bar=null;render()},
  verDeudas:v=>{if(v&&v!==U.libro){U.libro=v;L.libro=v;saveLocal()}irTab('deudas');render()},
  mes:v=>{U.mes=shiftMes(U.mes,+v);U.bar=null;render()},
  mesHoy:()=>{U.mes=mesActual();U.bar=null;render()},
@@ -1795,12 +2038,34 @@ const A={
  fTipo:v=>{U.f.tipo=v;render()},
  fFoto:()=>{U.f.foto=!U.f.foto;render()},
  fTodo:()=>{U.f.todo=!U.f.todo;render()},
- fLimpiar:()=>{U.f={q:'',tipo:'todos',cat:'',medio:'',etq:'',foto:false,todo:U.f.todo};render()},
+ fLimpiar:()=>{U.f={q:'',tipo:'todos',cat:'',medio:'',etq:'',foto:false,falta:false,todo:U.f.todo};render()},
  editPresu:v=>editPresu(v),
  guardarPresu:async v=>{const c=S.cats.find(x=>x.id===v);const val=r2(parseMonto($('#pmonto').value));if(val<0)return;c.presu=val;save();Nube.cfg();await closeTop();render();toast(val>0?`Presupuesto de ${esc(c.nombre)}: ${fmt(val)} al mes`:'Presupuesto quitado','ok')},
  quitarPresu:async v=>{const c=S.cats.find(x=>x.id===v);c.presu=0;save();Nube.cfg();await closeTop();render()},
  sugerir:()=>sugerir(),
  nuevaDeuda:()=>formDeuda(),
+ nuevoPrestamo:()=>formPrestamo(),
+ pDir:v=>{const el=topSheet();if(!el._p)return;el._p.dir=v;actPres(el)},
+ pLib:v=>{const el=topSheet();if(!el._p)return;el._p.libro=v;actPres(el)},
+ pMed:v=>{const el=topSheet();if(!el._p)return;el._p.medio=v;actPres(el)},
+ vMed:v=>{const el=topSheet();if(!el._v)return;el._v.medio=v;$$('#vmed .mchip',el).forEach(b=>b.classList.toggle('on',b.dataset.v===v));el._arch.medio=v;renderArch(el)},
+ guardarPrestamo:v=>guardarPrestamo(v),
+ verPrestamo:v=>verPrestamo(v),
+ menuPres:v=>menuPres(v),
+ editPres:async v=>{await closeTop();formPrestamo(v)},
+ delPres:async v=>{await closeTop();delPres(v)},
+ gastoPres:v=>gastoPres(v),
+ gastoPresM:async v=>{await closeTop();gastoPres(v)},
+ nuevaDev:v=>formDev(v),
+ editDev:v=>{const[p,d]=String(v).split('|');formDev(p,d)},
+ guardarDev:v=>guardarDev(v),
+ delDev:v=>delDev(v),
+ archVer:async()=>{const el=topSheet();const a=el&&el._arch;if(!a)return;let v=a.fotoNueva;if(!v&&a.id)v=await fotoLocalONube(a.id).catch(()=>null);if(v)verComprobante(v);else toast('El comprobante está en otro equipo y no hay conexión','warn')},
+ archQuitar:()=>{const el=topSheet();const a=el&&el._arch;if(!a)return;a.fotoNueva=null;a.fotoQuitar=!!a.foto;if(a.thumb){URL.revokeObjectURL(a.thumb);a.thumb=null}renderArch(el)},
+ archAbrir:async v=>{const r=await fotoLocalONube(v).catch(()=>null);if(r)verComprobante(r);else toast('El comprobante está en otro equipo y no hay conexión','warn')},
+ fPresQuitar:()=>{if(!F)return;F.prestamo=null;renderPresTag()},
+ fFalta:()=>{U.f.falta=!U.f.falta;render()},
+ verFaltan:()=>{U.f={...U.f,falta:true,tipo:'todos'};irTab('movs');render()},
  dTipo:v=>{const el=topSheet();el._dtipo=v;actTipoDeuda(el)},
  guardarDeuda:v=>guardarDeuda(v),
  pagarDeuda:v=>pagarDeuda(v),
@@ -1883,6 +2148,9 @@ document.addEventListener('change',async e=>{const t=e.target;const f=t.dataset.
  if(f==='cpt'&&F){F.cpt=t.value;t.classList.toggle('on',!!t.value);if(t.value==='F'&&!F.mas){A.fMas()}}
  if(f==='foto'&&F){const file=t.files&&t.files[0];if(!file)return;try{const v=await comprimir(file);if(!F)return;F.fotoNueva=v;F.fotoQuitar=false;if(F.thumb)URL.revokeObjectURL(F.thumb);F.thumb=v.type==='img'?URL.createObjectURL(v.blob):null;renderFx();toast('Comprobante adjuntado','ok')}catch(err){toast(esc(err.message||err),'bad')}}
  if(f==='pfImg'){const file=t.files&&t.files[0];const el=t.closest('.sheet');if(!file||!el)return;try{const b=await recodificar(file,384,.85);const u=await blobToDataURL(b);el._img=u;const l=libroById(el._lid);$('#peav',el).innerHTML=avatarHTML({...l,perfil:{...pf(l),logo:u,foto:u}},'sm');$('#peavq',el).classList.remove('hidden');$('#peavl',el).textContent='Cambiar'}catch(err){toast(esc(err.message||err),'bad')}}
+ if(f==='arch'){const file=t.files&&t.files[0];const el=t.closest('.sheet');const a=el&&el._arch;if(!file||!a)return;try{const v=await comprimir(file);a.fotoNueva=v;a.fotoQuitar=false;if(a.thumb)URL.revokeObjectURL(a.thumb);a.thumb=v.type==='img'?URL.createObjectURL(v.blob):null;renderArch(el);toast('Comprobante adjuntado','ok')}catch(err){toast(esc(err.message||err),'bad')}}
+ if(f==='archDirecto'){const file=t.files&&t.files[0];const id=t.dataset.v;const d=S.deudas.find(x=>x.id===id);if(!file||!d)return;try{const c=await comprimir(file);const fv=Date.now();const fo={...c,v:fv};await idbPut(id,fo);d.foto=fo.type;d.fotoV=fv;save();Nube.deuda(d);Nube.putFoto(id,fo);refrescarPres(id);renderPronto();toast('Comprobante agregado','ok')}catch(err){toast(esc(err.message||err),'bad')}}
+ if(t.id==='fpres'&&F){F.prestamo=t.value||null;renderPresTag()}
  if(f==='fotoDet'){const file=t.files&&t.files[0];const id=t.dataset.v;const m=S.movs.find(x=>x.id===id);if(!file||!m)return;try{const c=await comprimir(file);const fv=Date.now();const fo={...c,v:fv};await idbPut(id,fo);m.foto=fo.type;m.fotoV=fv;save();Nube.mov(m);Nube.putFoto(id,fo);refrescarDetalle(id);renderPronto();toast('Comprobante agregado','ok')}catch(err){toast(esc(err.message||err),'bad')}}
  if(f==='tc'){const v=parseMonto(t.value);if(v>0&&v<100){S.cfg.tc=r2(v*1000)/1000;save();Nube.cfg();toast('Tipo de cambio: '+S.cfg.tc,'ok')}else{t.value=S.cfg.tc;toast('Tipo de cambio no válido','bad')}}
  if(f==='lockAfter'){L.lockAfter=+t.value;saveLocal()}
