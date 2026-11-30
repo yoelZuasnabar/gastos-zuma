@@ -44,3 +44,7 @@ Reemplaza los archivos y cambia `VERSION` en `sw.js`. La app avisa «Hay una ver
 ## Datos
 
 Los datos se guardan en el equipo y, con sesión iniciada, en tu propia base de Firebase; solo tu cuenta puede leerlos. El repositorio público solo contiene el código.
+
+## Supervisión ZUMA (carpeta `supervision/`)
+
+App aparte para la supervisión de la obra del complejo deportivo de Huanchos (CUI 2721153): valorizaciones, cuaderno de obra, plazo, calidad, adicionales, seguridad, informe mensual y liquidación. Tiene su propio service worker y su propio ícono; se instala desde `https://yoelzuasnabar.github.io/gastos-zuma/supervision/`. El service worker de Gastos ZUMA no atiende esa carpeta.

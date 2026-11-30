@@ -1,5 +1,5 @@
 /* Gastos ZUMA — service worker. Cambia VERSION al publicar una versión nueva. */
-const VERSION = 'gastos-zuma-2.8.0';
+const VERSION = 'gastos-zuma-2.8.1';
 const ASSETS = [
   './',
   './index.html',
@@ -37,6 +37,8 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+  // La carpeta supervision/ es otra app (Supervisión ZUMA) con su propio service worker.
+  if (url.pathname.startsWith(new URL('./supervision/', self.location).pathname)) return;
   if (req.mode === 'navigate') {
     e.respondWith(caches.match('./index.html').then(r => r || fetch(req)));
     return;
